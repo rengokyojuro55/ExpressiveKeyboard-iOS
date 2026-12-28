@@ -5,7 +5,9 @@
          <BuildActionEntry buildForTesting = "YES" buildForRunning = "YES" buildForProfiling = "YES" buildForArchiving = "YES" buildForAnalyzing = "YES"><BuildableReference BuildableIdentifier = "primary" BlueprintIdentifier = "D2A57DC1D883FD21FB995169" BuildableName = "Expressive.app" BlueprintName = "Expressive" ReferencedContainer = "container:ExpressiveKeyboard.xcodeproj"></BuildableReference></BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
-   <TestAction buildConfiguration = "Debug" selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB" shouldUseLaunchSchemeArgsEnv = "YES">
+   <TestAction buildConfiguration = "Debug" shouldUseLaunchSchemeArgsEnv = "YES"
+      selectedDebuggerIdentifier = ""
+      selectedLauncherIdentifier = "Xcode.IDEFoundation.Launcher.PosixSpawn">
       <Testables>
          <TestableReference skipped = "NO"><BuildableReference BuildableIdentifier = "primary" BlueprintIdentifier = "4C70860B40F8D4EBB1E3E0F0" BuildableName = "UITests.xctest" BlueprintName = "UITests" ReferencedContainer = "container:ExpressiveKeyboard.xcodeproj"></BuildableReference></TestableReference>
       </Testables>

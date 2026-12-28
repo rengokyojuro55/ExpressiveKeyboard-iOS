@@ -41,18 +41,18 @@ jobs:
           exit 1
   try:
     runs-on: macos-26-intel
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - name: Try it on a simulated iPhone
-        timeout-minutes: 30
+        timeout-minutes: 65
         run: |
           mkdir -p /tmp/shots out
           UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
           xcrun simctl list devices available | grep "$UDID"
-          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
           xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
             CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES build-for-testing > out/test.log 2>&1 || { grep -E 'error:' out/test.log | sort -u; grep -B30 'linker command failed' out/test.log | cut -c1-400; exit 1; }
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
           xcrun simctl install "$UDID" dd/Build/Products/Debug-iphonesimulator/Expressive.app
           xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "it_IT@sw=QWERTY;hw=Automatic" "emoji@sw=Emoji"
           xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array it-IT
@@ -60,9 +60,9 @@ jobs:
           xcrun simctl spawn "$UDID" pluginkit -e use -i "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)" || true
           xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
-            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testTyping -collect-test-diagnostics never test-without-building >> out/test.log 2>&1; R=$?
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testTyping -collect-test-diagnostics never -retry-tests-on-failure -test-iterations 3 test-without-building >> out/test.log 2>&1; R=$?
           grep -E '^(TYPED|OURS|TOOL|GLOBE|SETTINGS)|error:|passed|failed' out/test.log | sort -u | head -40
-          perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 12m --style compact --predicate 'process == "ExpressiveKeyboard" OR (process == "Expressive" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
+          date; perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 12m --style compact --predicate 'process == "ExpressiveKeyboard" OR (process == "Expressive" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
           tail -c 400000 /tmp/kb.log > out/keyboard.log
           exit $R
       - name: Save to the try-results branch

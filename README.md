@@ -2,7 +2,7 @@
 
 Versione iOS non ufficiale di [Expressive Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) 11.3.4, riscritta in Swift.
 
-**Stato: mai compilata.** Il codice è stato scritto senza Xcode. Il motore C++ e i plugin JavaScript sono stati provati, la parte Swift no: aspettati errori da sistemare alla prima build.
+**Stato:** compila con Xcode 26. Ogni modifica viene provata su un iPhone simulato; non è stata ancora provata su un iPhone vero.
 
 ## Compilare
 
@@ -12,7 +12,7 @@ Con un Mac (Xcode 16 o più recente):
 2. Apri `ExpressiveKeyboard.xcodeproj`. Per entrambi i target, in *Signing & Capabilities*, scegli il tuo team.
 3. Collega l'iPhone e premi ▶︎.
 
-Senza Mac: carica la cartella in un repository GitHub. *Actions → iOS build* compila su un Mac in cloud e lascia tra gli *Artifacts* il file `build.log` con gli errori e, se tutto va bene, `Expressive-unsigned.ipa`, da firmare con il tuo Apple ID usando uno strumento come AltStore o Sideloadly. Con un Apple ID gratuito l'app scade dopo 7 giorni e va rinnovata.
+Senza Mac: carica la cartella in un repository GitHub. *Actions → iOS build* compila su un Mac in cloud e salva nel ramo `build` il file `build.log` e `Expressive.ipa`, da firmare con il tuo Apple ID usando uno strumento come AltStore o Sideloadly. Con un Apple ID gratuito l'app scade dopo 7 giorni e va rinnovata.
 
 ## Attivare
 
