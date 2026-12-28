@@ -41,11 +41,11 @@ jobs:
           exit 1
   try:
     runs-on: macos-26-intel
-    timeout-minutes: 75
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
       - name: Try it on a simulated iPhone
-        timeout-minutes: 65
+        timeout-minutes: 100
         run: |
           mkdir -p /tmp/shots out
           for h in media i; do curl -sS -m 40 -o /dev/null -w "$h %{http_code} %{size_download} bytes %{time_total}s %{content_type}\n" "https://$h.giphy.com/media/Ju7l5y9osyymQ/200w_d.gif"; done > out/net.txt 2>&1 || true
@@ -61,10 +61,10 @@ jobs:
           xcrun simctl spawn "$UDID" pluginkit -e use -i "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)" || true
           xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
-            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testReopening -collect-test-diagnostics never -retry-tests-on-failure -test-iterations 2 test-without-building >> out/test.log 2>&1 && R=0 || R=$?
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testReopening -only-testing:UITests/KeyboardTests/testTyping -collect-test-diagnostics never -retry-tests-on-failure -test-iterations 2 test-without-building >> out/test.log 2>&1 && R=0 || R=$?
           grep -E '^(TYPED|OURS|TOOL|GLOBE|SETTINGS|HEIGHTS)|error:|passed|failed' out/test.log | sort -u | head -40
-          date; perl -e 'alarm 240; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 25m --style compact --predicate 'subsystem == "ek" OR (process == "ExpressiveKeyboard" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
-          tail -c 400000 /tmp/kb.log > out/keyboard.log
+          date; perl -e 'alarm 240; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 55m --style compact --predicate 'subsystem == "ek" OR (process == "ExpressiveKeyboard" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
+          tail -c 900000 /tmp/kb.log > out/keyboard.log
           exit $R
       - name: Save to the try-results branch
         if: always()

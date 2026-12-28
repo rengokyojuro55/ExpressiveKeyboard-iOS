@@ -48,7 +48,21 @@ final class KeyboardViewController: UIInputViewController {
         updateLayout()
     }
 
-    deinit { mark("controller gone") }
+    deinit {
+        // iOS can hold on to the root view of a closed keyboard: take everything out of it, or each opening leaves its keys in memory
+        #if DEBUG
+        let left: [(String, () -> AnyObject?)] = [("model", { [weak m = model] in m }), ("canvas", { [weak c = canvas] in c }), ("stage", { [weak s = stage] in s }),
+                                                  ("header", { [weak h = header] in h }), ("headerView", { [weak h = header?.view] in h }), ("body", { [weak b = body] in b }), ("root", { [weak v = viewIfLoaded] in v })]
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3) { mark("LEFT " + left.filter { $0.1() != nil }.map(\.0).joined(separator: " ")) }
+        #endif
+        for h in [header, body] as [UIViewController?] {
+            h?.willMove(toParent: nil)
+            h?.view.removeFromSuperview()
+            h?.removeFromParent()
+        }
+        stage.removeFromSuperview()
+        mark("controller gone")
+    }
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
