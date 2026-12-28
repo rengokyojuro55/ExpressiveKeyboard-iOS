@@ -4,6 +4,7 @@ import UIKit
 final class KeyboardViewController: UIInputViewController {
     let model = KeyboardModel()
     let canvas = KeyboardCanvas()
+    private let stage = UIView()
     private let overlay = OverlayView()
     private let backdrop = BackdropView()
     private var header: UIHostingController<HeaderView>!
@@ -18,9 +19,18 @@ final class KeyboardViewController: UIInputViewController {
         super.viewDidLoad()
         model.controller = self
         canvas.host = model
-        canvas.popupLayer = view
+        // A self-sizing input view, filled by a box held with Auto Layout: with plain frames iOS 26 keeps a height of its own
+        let input = UIInputView(frame: .zero, inputViewStyle: .keyboard)
+        input.allowsSelfSizing = true
+        input.translatesAutoresizingMaskIntoConstraints = false
+        inputView = input
+        stage.translatesAutoresizingMaskIntoConstraints = false
+        input.addSubview(stage)
+        NSLayoutConstraint.activate([stage.leadingAnchor.constraint(equalTo: input.leadingAnchor), stage.trailingAnchor.constraint(equalTo: input.trailingAnchor),
+                                     stage.topAnchor.constraint(equalTo: input.topAnchor), stage.bottomAnchor.constraint(equalTo: input.bottomAnchor)])
+        canvas.popupLayer = stage
         canvas.onTouch = { [weak self] p in self?.spark(p) }
-        view.addSubview(backdrop)
+        stage.addSubview(backdrop)
         header = UIHostingController(rootView: HeaderView(model: model))
         body = UIHostingController(rootView: PanelHost(model: model))
         if #available(iOS 16.4, *) { header.safeAreaRegions = []; body.safeAreaRegions = [] }
@@ -29,15 +39,14 @@ final class KeyboardViewController: UIInputViewController {
             addChild(h)
             h.view.backgroundColor = .clear
             h.view.autoresizingMask = []   // the frames are ours; a flexible height would tie them to the keyboard's
-            view.addSubview(h.view)
+            stage.addSubview(h.view)
             h.didMove(toParent: self)
         }
-        view.insertSubview(canvas, belowSubview: header.view)
-        view.addSubview(overlay)
-        let c = view.heightAnchor.constraint(equalToConstant: 300)
+        stage.insertSubview(canvas, belowSubview: header.view)
+        stage.addSubview(overlay)
+        let c = input.heightAnchor.constraint(equalToConstant: 300)
         c.priority = UILayoutPriority(999)
         c.isActive = true
-        (view as? UIInputView)?.allowsSelfSizing = true
         height = c
         updateLayout()
     }
@@ -55,8 +64,6 @@ final class KeyboardViewController: UIInputViewController {
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
             guard let v = self?.view else { return }
             mark("height asked \(self?.height?.constant ?? 0) got \(v.bounds.height) \(type(of: v)) mask \(v.autoresizingMask.rawValue) tamic \(v.translatesAutoresizingMaskIntoConstraints)")
-            for c in v.constraintsAffectingLayout(for: .vertical) { mark("constraint \(c)") }
-            self?.tryHeights(0)
         }
         #endif
     }
@@ -87,30 +94,6 @@ final class KeyboardViewController: UIInputViewController {
         GifCache.clear()
         EmojiSprites.clear()
     }
-
-    #if DEBUG
-    /// Looks for the call that makes iOS honour the height when it kept the one of the previous keyboard.
-    private func tryHeights(_ step: Int) {
-        guard let c = height, abs(view.bounds.height - c.constant) > 1 else { mark("HEIGHT right before step \(step)"); return }
-        let want = c.constant
-        switch step {
-        case 0: c.constant = want + 1; view.superview?.layoutIfNeeded(); c.constant = want
-        case 1: c.isActive = false; view.layoutIfNeeded(); c.isActive = true; view.setNeedsLayout(); view.superview?.layoutIfNeeded()
-        case 2: preferredContentSize = CGSize(width: view.bounds.width, height: want)
-        case 3: c.isActive = false; c.priority = .required; c.isActive = true; view.superview?.layoutIfNeeded()
-        case 4: view.invalidateIntrinsicContentSize(); inputView?.setNeedsUpdateConstraints(); inputView?.updateConstraintsIfNeeded()
-        case 5: view.constraintsAffectingLayout(for: .vertical).first { $0.identifier == "UIView-Encapsulated-Layout-Height" }?.constant = want; view.superview?.layoutIfNeeded()
-        case 6: view.translatesAutoresizingMaskIntoConstraints = false; view.superview?.layoutIfNeeded()
-        case 7: view.frame.size.height = want; view.superview?.frame.size.height = want
-        default: mark("HEIGHT no step worked"); return
-        }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
-            guard let self = self else { return }
-            mark("HEIGHT step \(step) wants \(want) has \(self.view.bounds.height) window \(self.view.window?.bounds.height ?? -1)")
-            self.tryHeights(step + 1)
-        }
-    }
-    #endif
 
     // MARK: layout
 
