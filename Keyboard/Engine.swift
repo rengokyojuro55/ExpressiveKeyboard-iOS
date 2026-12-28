@@ -125,8 +125,10 @@ final class Engine {
         guard let id = language?.base else { return }
         let w = word.lowercased()
         queue.async { [self] in
-            learned[id]?.words[w] = nil
-            learned[id]?.pairs = learned[id]?.pairs.filter { !$0.key.hasSuffix(" " + w) } ?? [:]
+            var l = learned[id] ?? Learned()
+            l.words[w] = nil
+            l.pairs = l.pairs.filter { !$0.key.hasSuffix(" " + w) }
+            learned[id] = l
             flush()
         }
     }
