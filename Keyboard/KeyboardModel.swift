@@ -732,6 +732,7 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
             do {
                 let (out, who) = try await AI.run(task, text: x.text, instruction: instruction, settings: self.s, language: lang)
                 self.busyTask = nil
+                mark("ai \(task.id) by \(who): \(x.text) -> \(out)")
                 let now = self.scope()
                 guard x.text == now.text else { self.flash(T("Il testo è cambiato: riprova", "The text changed: try again")); return }
                 switch task.id {
@@ -742,6 +743,7 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
                 }
             } catch {
                 self.busyTask = nil
+                mark("ai failed \(error.localizedDescription)")
                 if !(error is CancellationError) { self.flash(error.localizedDescription) }
             }
         }

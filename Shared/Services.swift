@@ -14,6 +14,7 @@ enum Net {
         let c = URLSessionConfiguration.ephemeral
         c.timeoutIntervalForRequest = 30
         c.urlCache = nil
+        c.httpMaximumConnectionsPerHost = 4
         return URLSession(configuration: c)
     }()
 

@@ -35,13 +35,26 @@ final class EmojiCatalog {
             let e = String(p[0]), tones = p[1].split(separator: " ").map(String.init)
             let sprites = p.count > 5 ? Int(p[5]) ?? tones.count : tones.count
             let keys = "\(p[2]) \(p[3]) \(p[4])".lowercased().replacingOccurrences(of: " | ", with: " ")
-            items.append(EmojiItem(emoji: e, index: sprites >= 0 ? n : -1, variants: tones, haystack: " " + keys))
+            if Self.drawable(e) { items.append(EmojiItem(emoji: e, index: sprites >= 0 ? n : -1, variants: tones, haystack: " " + keys)) }
             if sprites >= 0 { indices[e] = n; n += 1 }
             for (i, v) in tones.enumerated() where i < sprites { indices[v] = n; n += 1 }
             for w in p[2].split(separator: " ") where w.count > 2 && words[w.lowercased()] == nil { words[w.lowercased()] = e }
         }
         close()
+        mark("emoji \(groups.reduce(0) { $0 + $1.items.count }) of \(n) sprites")
         for (k, v) in Self.italian { for w in v.split(separator: " ") { words[String(w)] = k } }
+    }
+
+    /// Emoji newer than this iOS would show as a question mark, here and in the message.
+    private static let font = CTFontCreateWithName("AppleColorEmoji" as CFString, 20, nil)
+    private static func drawable(_ e: String) -> Bool {
+        let line = CTLineCreateWithAttributedString(NSAttributedString(string: e, attributes: [.init(kCTFontAttributeName as String): font]))
+        let runs = CTLineGetGlyphRuns(line) as! [CTRun]
+        guard runs.count == 1 else { return false }
+        var g = CGGlyph(0)
+        CTRunGetGlyphs(runs[0], CFRange(location: 0, length: 1), &g)
+        let used = (CTRunGetAttributes(runs[0]) as NSDictionary)[kCTFontAttributeName as String]
+        return g != 0 && used.map { CTFontCopyPostScriptName($0 as! CTFont) as String == "AppleColorEmoji" } == true
     }
 
     func index(_ e: String) -> Int { indices[e] ?? indices[e.replacingOccurrences(of: "\u{FE0F}", with: "")] ?? -1 }

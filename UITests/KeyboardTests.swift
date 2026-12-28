@@ -101,6 +101,8 @@ final class KeyboardTests: XCTestCase {
         shot("6-symbols")
         touch(any(app, ["ABC", "abc"]))
         _ = key("q").waitForExistence(timeout: 20)
+        for w in ["io", "o", "fame"] { for c in w { tap(String(c)) }; touch(space) }
+        print("TYPED [\(field.value ?? "nil")]")
         for (n, l) in [("5-emoji", ["Emoji"]), ("7-plugins", ["Plugin", "Plugins"]), ("8-translate", ["Traduttore", "Translator"]), ("9-ai", ["Scrivi con l'IA", "AI writing"]), ("10-gif", ["GIF"]), ("11-clipboard", ["Appunti", "Clipboard"])] {
             var tool = any(app, l)
             if !tool.exists { touch(any(app, ["Funzioni", "Tools"])); tool = any(app, l); _ = tool.waitForExistence(timeout: 20) }
@@ -111,6 +113,12 @@ final class KeyboardTests: XCTestCase {
             XCTAssertTrue(opened, "panel \(l[0]) did not open")
             sleep(l[0] == "GIF" ? 25 : 6)
             shot(n)
+            if l[0].hasPrefix("Scrivi") {
+                touch(any(app, ["Correggi", "Fix"]))
+                sleep(20)
+                print("AI [\(field.value ?? "nil")]")
+                shot("9b-fixed")
+            }
             if l[0] == "Traduttore" {
                 for c in ["c", "a", "s", "a"] { tap(c) }
                 sleep(12)
@@ -120,9 +128,49 @@ final class KeyboardTests: XCTestCase {
             _ = any(app, ["Funzioni", "Tools"]).waitForExistence(timeout: 30)
         }
         shot("12-end")
+        heights()
         print("OURS at the end \(ours)")
         XCTAssertTrue(ours, "the keyboard did not come back")
     }
+    /// Opens the keyboard first in line, then again coming from the emoji keyboard, whose height iOS may keep.
+    private func heights() {
+        let settings = XCUIApplication(bundleIdentifier: "com.apple.Preferences")
+        settings.launch()
+        sleep(4)
+        func go(_ names: [String]) {
+            let p = NSPredicate(format: "label BEGINSWITH %@ OR label BEGINSWITH %@", names[0], names[1])
+            for _ in 0..<6 {
+                for q in [settings.buttons, settings.cells, settings.staticTexts] {
+                    let e = q.matching(p).firstMatch
+                    if e.exists, e.frame.maxY < settings.frame.maxY - 60, e.frame.minY > 90 { touch(e); sleep(3); print("SETTINGS \(names[0]) ok"); return }
+                }
+                settings.swipeUp()
+                sleep(1)
+            }
+            print("SETTINGS \(names[0]) not found")
+        }
+        for n in [["Generali", "General"], ["Tastiera", "Keyboard"], ["Tastiere", "Keyboards"], ["Aggiungi nuova tastiera", "Add New Keyboard"], ["Emoji", "Emoji"]] { go(n) }
+        shot("s3-emoji")
+        app.terminate()
+        app.launch()
+        sleep(3)
+        (app.textFields.firstMatch.exists ? app.textFields.firstMatch : app.textViews.firstMatch).tap()
+        sleep(12)
+        print("HEIGHTS first \(ours)")
+        shot("h1-first")
+        for i in 0..<5 {
+            let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
+            guard globe.waitForExistence(timeout: 5) else { print("GLOBE not found"); break }
+            touch(globe)
+            sleep(5)
+            print("HEIGHTS turn \(i) ours \(ours)")
+            shot("h2-turn\(i)")
+            if ours { break }
+        }
+        sleep(25)
+        shot("h3-after")
+    }
+
     private func back() {
         let b = any(app, ["Indietro", "Back"])
         if b.exists { touch(b) }

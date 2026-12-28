@@ -136,12 +136,21 @@ struct AnimatedGif: UIViewRepresentable {
             image = nil
             let mine = token
             job = Task { @MainActor [weak self] in
-                guard let d = try? await GifCache.data(u), let self = self, self.token == mine else { return }
-                CGAnimateImageDataWithBlock(d as CFData, nil) { [weak self] _, frame, stop in
+                let d = try? await GifCache.data(u)
+                guard let self = self, self.token == mine else { return }
+                guard let d = d else { self.failed(); return }
+                self.contentMode = .scaleAspectFill
+                let state = CGAnimateImageDataWithBlock(d as CFData, nil) { [weak self] _, frame, stop in
                     guard let me = self, me.token == mine, me.window != nil else { stop.pointee = true; return }
                     me.image = UIImage(cgImage: frame)
                 }
+                if state != noErr { if let still = UIImage(data: d) { self.image = still } else { self.failed() } }
             }
+        }
+        private func failed() {
+            tintColor = .secondaryLabel
+            contentMode = .center
+            image = UIImage(systemName: "wifi.slash")
         }
         func stop() { token += 1; job?.cancel() }
         override func didMoveToWindow() {
@@ -166,7 +175,11 @@ enum GifCache {
     private static let cache: NSCache<NSString, NSData> = { let c = NSCache<NSString, NSData>(); c.totalCostLimit = 6_000_000; return c }()
     static func data(_ u: String) async throws -> Data {
         if let d = cache.object(forKey: u as NSString) { return d as Data }
-        let d = try await Net.data(u, timeout: 20)
+        var got = try? await Net.data(u, timeout: 15)
+        try Task.checkCancellation()
+        if got == nil { got = try? await Net.data(u.replacingOccurrences(of: "//media.giphy.com", with: "//i.giphy.com"), timeout: 30) }   // the second address of the same file
+        guard let d = got else { mark("gif failed \(u)"); throw ServiceError("no gif") }
+        mark("gif \(d.count) bytes")
         guard d.count < 3_000_000 else { throw ServiceError("too large") }
         cache.setObject(d as NSData, forKey: u as NSString, cost: d.count)
         return d

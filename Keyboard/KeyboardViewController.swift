@@ -56,8 +56,7 @@ final class KeyboardViewController: UIInputViewController {
             guard let v = self?.view else { return }
             mark("height asked \(self?.height?.constant ?? 0) got \(v.bounds.height) \(type(of: v)) mask \(v.autoresizingMask.rawValue) tamic \(v.translatesAutoresizingMaskIntoConstraints)")
             for c in v.constraintsAffectingLayout(for: .vertical) { mark("constraint \(c)") }
-            var up = v.superview
-            while let u = up { mark("above \(type(of: u)) \(u.frame)"); up = u.superview }
+            self?.tryHeights(0)
         }
         #endif
     }
@@ -88,6 +87,30 @@ final class KeyboardViewController: UIInputViewController {
         GifCache.clear()
         EmojiSprites.clear()
     }
+
+    #if DEBUG
+    /// Looks for the call that makes iOS honour the height when it kept the one of the previous keyboard.
+    private func tryHeights(_ step: Int) {
+        guard let c = height, abs(view.bounds.height - c.constant) > 1 else { mark("HEIGHT right before step \(step)"); return }
+        let want = c.constant
+        switch step {
+        case 0: c.constant = want + 1; view.superview?.layoutIfNeeded(); c.constant = want
+        case 1: c.isActive = false; view.layoutIfNeeded(); c.isActive = true; view.setNeedsLayout(); view.superview?.layoutIfNeeded()
+        case 2: preferredContentSize = CGSize(width: view.bounds.width, height: want)
+        case 3: c.isActive = false; c.priority = .required; c.isActive = true; view.superview?.layoutIfNeeded()
+        case 4: view.invalidateIntrinsicContentSize(); inputView?.setNeedsUpdateConstraints(); inputView?.updateConstraintsIfNeeded()
+        case 5: view.constraintsAffectingLayout(for: .vertical).first { $0.identifier == "UIView-Encapsulated-Layout-Height" }?.constant = want; view.superview?.layoutIfNeeded()
+        case 6: view.translatesAutoresizingMaskIntoConstraints = false; view.superview?.layoutIfNeeded()
+        case 7: view.frame.size.height = want; view.superview?.frame.size.height = want
+        default: mark("HEIGHT no step worked"); return
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
+            guard let self = self else { return }
+            mark("HEIGHT step \(step) wants \(want) has \(self.view.bounds.height) window \(self.view.window?.bounds.height ?? -1)")
+            self.tryHeights(step + 1)
+        }
+    }
+    #endif
 
     // MARK: layout
 
