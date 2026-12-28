@@ -1,0 +1,942 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-28 18:10:29.003 E  SpringBoard[5472:53be] [com.apple.FrontBoard:Scene] [com.apple.SpringBoard.SceneWorkspace.FullKeyboardAccessUI:SUIS-FullKeyboardAccessUI-UIWindowSceneSessionRoleApplication:[Main] - 1] updated settings were not derived from the scene's previous settings
+2026-12-28 18:10:33.260 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Workspace] [com.apple.fullkeyboardaccess] savedCachedGUIDString=(null) currentCacheGUID=685ACE68-13ED-419F-AD4E-17D18123F656 savedInstallInstanceID=(null) currentInstallInstanceID=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/FullKeyboardAccess.app/ savedIngestorVersionNSNumber=(null) currentIngestorVersion=5 dataStore=<FBSApplicationDataStore: 0x600000cf72a0; com.apple.fullkeyboardaccess (legacy)>
+2026-12-28 18:10:33.261 E  SpringBoard[5472:53be] [com.apple.SplashBoard:FileManifest] [com.apple.fullkeyboardaccess] ID Mismatch. purging and reingesting. savedCachedGUIDString=(null) currentCacheGUID=685ACE68-13ED-419F-AD4E-17D18123F656 savedInstallInstanceID=(null) currentInstallInstanceID=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/FullKeyboardAccess.app/ savedIngestorVersionNSNumber=(null) currentIngestorVersion=5 dataStore=<FBSApplicationDataStore: 0x600000cf72a0; com.apple.fullkeyboardaccess (legacy)>
+2026-12-28 18:10:43.470 E  SpringBoard[5472:7979] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:10:43.470 E  SpringBoard[5472:7979] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:10:43.471 E  SpringBoard[5472:7979] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:10:47.344 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.346 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.347 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.349 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.350 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.351 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.353 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.354 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:47.649 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:10:47.664 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:10:47.676 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:10:48.004 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.005 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.007 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.008 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.010 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.011 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.013 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.014 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:10:48.189 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:10:48.200 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:10:48.208 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:10:59.887 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 4>] (Widget) Unable to find extension for extension identity: com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension.
+2026-12-28 18:10:59.907 E  SpringBoard[5472:53be] [com.apple.chrono:ViewController] [0x10f1eb600-Timeline[com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension:BatteriesAvocadoWidget:systemSmall::164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--164.33w-164.33h-27
+2026-12-28 18:11:00.188 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 4>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:11:00.232 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 4>] (Widget) Unable to find extension for extension identity: com.apple.Maps::com.apple.Maps.GeneralMapsWidget.
+2026-12-28 18:11:00.941 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 4>] (Widget) Unable to find extension for extension identity: com.apple.Maps::com.apple.Maps.GeneralMapsWidget.
+2026-12-28 18:11:01.241 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:01.252 E  SpringBoard[5472:53be] [com.apple.chrono:ViewController] [0x10e923000-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall::164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.Calenda
+2026-12-28 18:11:01.275 E  SpringBoard[5472:53be] [com.apple.chrono:ViewController] [0x10e923000-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall::164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--16457217898248378414.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--16457217898248378414.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExte
+2026-12-28 18:11:02.000 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:02.003 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:02.004 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:02.007 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:02.008 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:02.018 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:02.025 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:02.040 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:05.581 F  SpringBoard[5472:7a51] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXNotificationManagementMAConstants with extension: plist
+2026-12-28 18:11:06.170 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:06.171 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:06.172 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:06.172 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:06.174 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:06.174 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:06.177 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:06.321 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:06.345 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:06.422 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:06.424 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:06.425 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:06.427 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:06.432 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:06.441 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:06.563 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:06.568 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:06.578 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:07.824 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:11:07.899 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:07.903 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:07.903 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:07.904 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:07.907 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:07.908 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:07.923 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:08.038 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:08.062 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:08.063 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:11:10.394 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Wallpaper] Error loading poster complication layout: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSUnderlyingError=0x600000c9e400 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+2026-12-28 18:11:11.085 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:11.086 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:11.087 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:11.088 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:11.089 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:11.092 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:11.095 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:11.102 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:16.092 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:11:16.110 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:16.110 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:16.111 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:16.111 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:16.112 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:16.112 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:16.115 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:16.117 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:16.123 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:16.123 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 5>] (Widget) Unable to find extension for extension identity: com.apple.Maps::com.apple.Maps.GeneralMapsWidget.
+2026-12-28 18:11:16.124 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 5>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:11:16.124 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 5>] (Widget) Unable to find extension for extension identity: com.apple.Maps::com.apple.Maps.GeneralMapsWidget.
+2026-12-28 18:11:19.724 E  SpringBoard[5472:53be] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:11:19.725 E  SpringBoard[5472:53be] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:11:30.946 E  SpringBoard[5472:7a37] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000e47990 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:11:30.974 E  SpringBoard[5472:7a37] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000e47cf0 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:11:31.574 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:11:31.611 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:31.612 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:31.612 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:31.613 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:31.616 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:31.616 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:31.622 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:11:31.627 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:11:31.632 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:11:31.633 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 6>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:12:06.369 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:12:06.415 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:06.416 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:06.416 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:12:06.417 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:06.418 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:06.418 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:06.421 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:06.425 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:12:06.490 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:06.490 E  SpringBoard[5472:53be] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x600002699ce0; options: <WidgetExtensionProviderOptions:0x0000600000efe250> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 7>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:12:11.677 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:12:11.724 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:11.725 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:11.726 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:12:11.727 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:11.731 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:11.732 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:11.739 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:11.744 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:12:11.775 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:28.222 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:12:28.244 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:28.247 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:28.248 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:12:28.250 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:28.251 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:28.253 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:28.258 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:28.260 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:12:28.267 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:12:49.522 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:12:50.097 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:50.097 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:12:50.144 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:50.156 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:12:50.161 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:13:45.576 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:13:45.600 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:45.600 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:13:45.601 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:45.609 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:45.612 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:13:47.764 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:13:47.795 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:47.796 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:13:47.797 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:47.800 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:47.802 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:13:50.558 E  SpringBoard[5472:53be] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x60000048c540 path=<PFServerPosterPath:0x6000026d34e0 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:13:50.579 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:50.579 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:13:50.580 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:50.583 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:13:50.585 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:14:59.898 E  SpringBoard[5472:7978] [com.apple.launchservices:appinstallation] could not make proxies from uuids in optimized path! Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=C203B95D-BAC4-4B52-BE09-C3D444B7680B, IS=false}
+2026-12-28 18:15:02.422 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:15:02.431 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:15:02.439 E  SpringBoard[5472:53be] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:15:02.603 E  SpringBoard[5472:53be] [com.apple.chrono:ViewController] [0x10e923000-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--16457217898248378414.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--16457217898248378414.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple
+2026-12-28 18:15:03.680 F  SpringBoard[5472:93ea] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:15:03.684 F  SpringBoard[5472:93ea] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:15:03.805 F  SpringBoard[5472:93ea] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:15:03.812 F  SpringBoard[5472:93ea] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:15:05.034 F  SpringBoard[5472:93ea] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:16:00.518 E  SpringBoard[10762:9cd7] [com.apple.FrontBoard:Scene] [com.apple.SpringBoard.SceneWorkspace.FullKeyboardAccessUI:SUIS-FullKeyboardAccessUI-UIWindowSceneSessionRoleApplication:[Main] - 1] updated settings were not derived from the scene's previous settings
+2026-12-28 18:16:24.370 E  SpringBoard[10762:9f6a] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:16:24.373 E  SpringBoard[10762:9f6a] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:16:24.374 E  SpringBoard[10762:9f6a] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:16:27.846 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:16:29.844 E  SpringBoard[10762:9fc4] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000e69650 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:16:31.213 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:16:31.249 E  SpringBoard[10762:9cd7] [com.apple.chrono:ViewController] [0x1119e3e00-Timeline[com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension:BatteriesAvocadoWidget:systemSmall::164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--15468702131535094024.dark.private-exception.snapshot” perché non c’è un file di quel tipo." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--15468702131535094024.dark.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAv
+2026-12-28 18:16:31.672 F  SpringBoard[10762:9fc5] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:16:31.678 F  SpringBoard[10762:9fc5] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:16:31.681 F  SpringBoard[10762:9fc5] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:16:31.682 F  SpringBoard[10762:9fc5] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:16:31.692 F  SpringBoard[10762:9fc5] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:16:32.399 E  SpringBoard[10762:9cd7] [com.apple.chrono:ViewController] [0x1112a5e00-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot” perché non c’è un file di quel tipo." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.appl
+2026-12-28 18:16:33.071 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:16:37.436 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Wallpaper] Error loading poster complication layout: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSUnderlyingError=0x600000fb7a80 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+2026-12-28 18:16:37.901 F  SpringBoard[10762:a239] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXNotificationManagementMAConstants with extension: plist
+2026-12-28 18:16:38.541 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:16:41.864 E  SpringBoard[10762:9cd7] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:16:41.866 E  SpringBoard[10762:9cd7] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:16:54.523 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:17:09.070 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:17:12.584 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:17:13.449 E  SpringBoard[10762:9fc4] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000d03a20 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:17:17.380 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:17:23.475 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:17:29.151 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:18:10.737 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:18:14.641 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:18:26.308 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:06.039 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:07.392 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:12.045 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:16.896 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:29.872 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:33.957 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:35.468 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:39.670 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:19:43.601 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:20:04.040 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000416d40 path=<PFServerPosterPath:0x600002666c40 com.apple.MercuryPoster:configuration:space.dynamic(DD8573ED-08EA-4331-922A-A4F6A07A79DF)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/DD8573ED-08EA-4331-922A-A4F6A07A79DF/versions/0/com.apple.posterkit.provi
+2026-12-28 18:21:35.496 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:21:35.506 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:21:35.514 E  SpringBoard[10762:9cd7] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:21:38.147 F  SpringBoard[10762:d033] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:21:38.258 F  SpringBoard[10762:d033] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:21:38.308 F  SpringBoard[10762:d033] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:21:38.315 F  SpringBoard[10762:d033] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:21:38.328 F  SpringBoard[10762:d033] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
