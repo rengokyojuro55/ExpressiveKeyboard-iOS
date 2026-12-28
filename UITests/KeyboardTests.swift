@@ -74,11 +74,13 @@ final class KeyboardTests: XCTestCase {
         XCTAssertTrue(field.waitForExistence(timeout: 10))
         field.tap()
         sleep(4)
-        for _ in 0..<4 where !ours {
+        for turn in 0..<6 where !ours {
             let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard", "Emoji"])
             guard globe.waitForExistence(timeout: 3) else { print("GLOBE not found"); break }
             touch(globe)
-            sleep(4)
+            let came = any(app, ["?123"]).waitForExistence(timeout: 15)
+            shot("k-turn\(turn)")
+            print("OURS turn \(turn) \(came)")
         }
         shot("2-keyboard")
         print("OURS \(ours)")
@@ -162,7 +164,7 @@ final class KeyboardTests: XCTestCase {
             let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
             guard globe.waitForExistence(timeout: 5) else { print("GLOBE not found"); break }
             touch(globe)
-            sleep(5)
+            _ = any(app, ["?123"]).waitForExistence(timeout: 15)
             print("HEIGHTS turn \(i) ours \(ours)")
             shot("h2-turn\(i)")
             if ours { break }
