@@ -74,6 +74,8 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
         PluginStore.shared.$all.dropFirst().receive(on: DispatchQueue.main).sink { [weak self] _ in self?.reloadPlugins() }.store(in: &bag)
     }
 
+    deinit { mark("model gone") }
+
     // MARK: life cycle
 
     func appear() {
@@ -100,6 +102,8 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
         job?.cancel()
         controller?.canvas.cancelTouches()
         scripts.emit("hide")
+        scripts.unload()
+        panel = .keyboard
     }
 
     private func reloadPlugins() {

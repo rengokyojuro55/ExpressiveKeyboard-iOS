@@ -51,7 +51,18 @@ final class ScriptHost: ObservableObject {
     private var tones: ToneBox?
     @Published private(set) var version = 0
 
+    /// One JavaScript machine for all mods: each would cost about a megabyte.
+    private static let machine = JSVirtualMachine()
+
     init(_ m: KeyboardModel) { model = m }
+    deinit { mods.forEach { $0.stop() } }
+
+    /// The keyboard was put away: iOS may keep the old controller, so nothing heavy stays in it.
+    func unload() {
+        mods.forEach { $0.stop() }
+        mods = []
+        signature = []
+    }
 
     var panels: [ScriptPanel] { mods.flatMap(\.panels) }
     var buttons: [ScriptButton] { mods.flatMap { $0.buttons.map(\.button) } }
@@ -188,7 +199,7 @@ final class ScriptHost: ObservableObject {
     }
 
     private func start(_ p: Plugin) -> Mod? {
-        guard let source = p.script, let c = JSContext(), let kb = JSValue(newObjectIn: c) else { return nil }
+        guard let source = p.script, let c = JSContext(virtualMachine: Self.machine), let kb = JSValue(newObjectIn: c) else { return nil }
         let m = Mod(p, c)
         c.name = p.id
         c.exceptionHandler = { [weak self] _, e in self?.log(p.id, "✕ " + (e?.toString() ?? "")) }

@@ -19,15 +19,12 @@ final class KeyboardViewController: UIInputViewController {
         super.viewDidLoad()
         model.controller = self
         canvas.host = model
-        // A self-sizing input view, filled by a box held with Auto Layout: with plain frames iOS 26 keeps a height of its own
-        let input = UIInputView(frame: .zero, inputViewStyle: .keyboard)
-        input.allowsSelfSizing = true
-        input.translatesAutoresizingMaskIntoConstraints = false
-        inputView = input
+        // Everything sits in a box held with Auto Layout: with plain frames alone iOS 26 keeps a height of its own.
+        // Replacing `inputView` avoids one resize at opening, but hides the keys from VoiceOver.
         stage.translatesAutoresizingMaskIntoConstraints = false
-        input.addSubview(stage)
-        NSLayoutConstraint.activate([stage.leadingAnchor.constraint(equalTo: input.leadingAnchor), stage.trailingAnchor.constraint(equalTo: input.trailingAnchor),
-                                     stage.topAnchor.constraint(equalTo: input.topAnchor), stage.bottomAnchor.constraint(equalTo: input.bottomAnchor)])
+        view.addSubview(stage)
+        NSLayoutConstraint.activate([stage.leadingAnchor.constraint(equalTo: view.leadingAnchor), stage.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+                                     stage.topAnchor.constraint(equalTo: view.topAnchor), stage.bottomAnchor.constraint(equalTo: view.bottomAnchor)])
         canvas.popupLayer = stage
         canvas.onTouch = { [weak self] p in self?.spark(p) }
         stage.addSubview(backdrop)
@@ -44,12 +41,14 @@ final class KeyboardViewController: UIInputViewController {
         }
         stage.insertSubview(canvas, belowSubview: header.view)
         stage.addSubview(overlay)
-        let c = input.heightAnchor.constraint(equalToConstant: 300)
+        let c = stage.heightAnchor.constraint(equalToConstant: 300)
         c.priority = UILayoutPriority(999)
         c.isActive = true
         height = c
         updateLayout()
     }
+
+    deinit { mark("controller gone") }
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
