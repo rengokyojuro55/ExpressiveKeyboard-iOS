@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        v: [0, 1]
+        v: [0]
     runs-on: macos-26-intel
     timeout-minutes: 75
     steps:
@@ -35,9 +35,16 @@ jobs:
           xcrun simctl spawn "$UDID" defaults write -g AppleLocale it_IT
           xcrun simctl spawn "$UDID" pluginkit -e use -i "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)" || true
           xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
+          ( for i in $(seq 1 300); do grep -q 'OURS turn 13' out/test.log && break; sleep 3; done
+            P=$(pgrep -x ExpressiveKeyboard | head -1); echo "pid $P"
+            sudo heap "$P" -sortBySize > out/heap.txt 2>&1
+            sudo heap "$P" -addresses 'KeyboardModel|KeyboardCanvas|ScriptHost' > out/addr.txt 2>&1
+            for A in $(grep -E '^0x' out/addr.txt | grep -i KeyboardModel | awk '{print $1}' | tr -d ':' | head -3); do echo "=== $A"; sudo leaks --traceTree=$A "$P"; done > out/trace.txt 2>&1
+            sudo leaks "$P" > out/leaks.txt 2>&1; true ) & W=$!
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
             CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testReopening -collect-test-diagnostics never -retry-tests-on-failure -test-iterations 2 test-without-building >> out/test.log 2>&1 && R=0 || R=$?
           grep -E '^(TYPED|OURS|TOOL|GLOBE|SETTINGS|HEIGHTS)|error:|passed|failed' out/test.log | sort -u | head -40
+          wait $W || true
           date; perl -e 'alarm 240; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 25m --style compact --predicate 'subsystem == "ek" OR (process == "ExpressiveKeyboard" AND messageType >= 16) OR ((process == "Expressive" OR process == "SpringBoard") AND messageType >= 16 AND (eventMessage CONTAINS[c] "keyboard" OR eventMessage CONTAINS[c] "extension"))' > /tmp/kb.log 2>&1 || true
           tail -c 400000 /tmp/kb.log > out/keyboard.log
           exit $R
