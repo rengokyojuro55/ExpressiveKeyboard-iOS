@@ -1,0 +1,19 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-28 14:25:46.175 E  ExpressiveKeyboard[18081:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 71625 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x7d
+2026-12-28 14:25:49.119 E  ExpressiveKeyboard[18081:f7ed] [com.apple.PlugInKit:lifecycle] WARNING: Did not receive handshake message from the host after waiting ~2 seconds. THIS MAY BE A SPURIOUS LAUNCH OF THE PLUGIN due to a message to an XPC endpoint other than the main service endpoint, or the CPU is highly contended and this extension or its host is not getting enough CPU time.
+2026-12-28 14:25:50.064 E  ExpressiveKeyboard[18081:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 14:26:26.543 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 32MB SEEN 4 height 874.0 asked 304.0 window 874.0
+2026-12-28 14:26:27.598 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 38MB SEEN 4 height 874.0 asked 304.0 window 874.0
+2026-12-28 14:26:27.965 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 41MB SEEN 4 height 874.0 asked 304.0 window 874.0
+2026-12-28 14:26:33.165 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 39MB SEEN 4 height 874.0 asked 304.0 window 874.0
+2026-12-28 14:26:33.707 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 44MB load it
+2026-12-28 14:26:34.768 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 54MB loaded
+2026-12-28 14:26:34.886 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 55MB SEEN 4 height 461.0 asked 304.0 window 461.0
+2026-12-28 14:26:34.913 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 55MB APPEARED
+2026-12-28 14:26:35.191 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 55MB SEEN 4 height 304.0 asked 304.0 window 304.0
+2026-12-28 14:26:36.979 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 55MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 14:26:36.981 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 55MB constraint <NSLayoutConstraint:0x60000222d770 'UIView-Encapsulated-Layout-Height' UIInputView:0x10a072080.height == 304   (active)>
+2026-12-28 14:26:36.982 Df ExpressiveKeyboard[18081:f7df] [ek:mark] MARK 55MB constraint <NSAutoresizingMaskLayoutConstraint:0x60000222d810 h=-&- v=-&- 'UIView-Encapsulated-Layout-Top' UIInputView:0x10a072080.minY == 0   (active, names: '|':UIView:0x10a06fd80 )>
+2026-12-28 14:26:37.042 Df ExpressiveKeyboard[18081:1012e] [ek:mark] MARK 55MB emoji 1920 of 3781 sprites
+2026-12-28 14:27:04.323 E  ExpressiveKeyboard[18081:1012a] [com.apple.BoardServices:XPCErrors] [S:2] Error received: Connection invalidated.
