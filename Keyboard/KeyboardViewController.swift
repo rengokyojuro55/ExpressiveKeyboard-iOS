@@ -1,6 +1,11 @@
 import SwiftUI
 import UIKit
 
+enum Lab {
+    static let variant = 0
+    static let beat = Timer.scheduledTimer(withTimeInterval: 5, repeats: true) { _ in mark("beat") }
+}
+
 final class KeyboardViewController: UIInputViewController {
     let model = KeyboardModel()
     let canvas = KeyboardCanvas()
@@ -17,6 +22,19 @@ final class KeyboardViewController: UIInputViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
+        _ = Lab.beat
+        mark("LIFE load")
+        if Lab.variant == 1 {
+            let l = UILabel()
+            l.text = "?123"
+            l.isAccessibilityElement = true
+            l.accessibilityLabel = "?123"
+            l.translatesAutoresizingMaskIntoConstraints = false
+            view.addSubview(l)
+            NSLayoutConstraint.activate([l.leadingAnchor.constraint(equalTo: view.leadingAnchor), l.trailingAnchor.constraint(equalTo: view.trailingAnchor), l.topAnchor.constraint(equalTo: view.topAnchor),
+                                         l.bottomAnchor.constraint(equalTo: view.bottomAnchor), l.heightAnchor.constraint(equalToConstant: 304)])
+            return
+        }
         model.controller = self
         canvas.host = model
         // Everything sits in a box held with Auto Layout: with plain frames alone iOS 26 keeps a height of its own.
@@ -52,12 +70,16 @@ final class KeyboardViewController: UIInputViewController {
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
+        mark("LIFE willAppear")
+        if Lab.variant == 1 { return }
         opened = false
         model.appear()
         updateLayout()
     }
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
+        mark("LIFE didAppear")
+        if Lab.variant == 1 { return }
         model.insertVoice()
         #if DEBUG
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
@@ -68,15 +90,19 @@ final class KeyboardViewController: UIInputViewController {
     }
     override func viewWillDisappear(_ animated: Bool) {
         super.viewWillDisappear(animated)
+        mark("LIFE willDisappear")
+        if Lab.variant == 1 { return }
         model.disappear()
     }
     override func textDidChange(_ textInput: UITextInput?) {
         super.textDidChange(textInput)
+        if Lab.variant == 1 { return }
         updateReturnKey()
         model.hostChangedText()
     }
     override func selectionDidChange(_ textInput: UITextInput?) {
         super.selectionDidChange(textInput)
+        if Lab.variant == 1 { return }
         model.hostChangedText()
     }
     override func traitCollectionDidChange(_ old: UITraitCollection?) {
@@ -166,6 +192,7 @@ final class KeyboardViewController: UIInputViewController {
 
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
+        if Lab.variant == 1 { return }
         if abs(canvas.frame.width - view.bounds.width) > 0.5 || abs(laidHeight - view.bounds.height) > 0.5 { updateLayout() }
     }
 

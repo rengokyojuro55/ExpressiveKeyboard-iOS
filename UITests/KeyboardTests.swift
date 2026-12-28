@@ -71,7 +71,7 @@ final class KeyboardTests: XCTestCase {
         sleep(4)
         (app.textFields.firstMatch.exists ? app.textFields.firstMatch : app.textViews.firstMatch).tap()
         sleep(5)
-        for i in 0..<14 {
+        for i in 0..<24 {
             let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
             guard globe.waitForExistence(timeout: 15) else { print("GLOBE not found"); continue }
             touch(globe)

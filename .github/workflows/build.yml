@@ -1,7 +1,7 @@
 name: iOS build
 on:
   push:
-    branches: [main]
+    branches: [height-lab]
   workflow_dispatch:
 permissions:
   contents: write
@@ -9,37 +9,11 @@ concurrency:
   group: ios-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  build:
-    runs-on: macos-26-intel
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - name: Compile for iPhone
-        run: |
-          mkdir -p out
-          xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Release \
-            -destination 'generic/platform=iOS' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO DEPLOYMENT_POSTPROCESSING=YES STRIP_INSTALLED_PRODUCT=YES GCC_OPTIMIZATION_LEVEL=3 build > out/build.log 2>&1 \
-            || { grep -E 'error:' out/build.log | sort -u; tail -15 out/build.log; exit 1; }
-      - name: Package the .ipa
-        run: |
-          APP=dd/Build/Products/Release-iphoneos/Expressive.app
-          GROUP=$(/usr/libexec/PlistBuddy -c 'Print :EKAppGroup' "$APP/Info.plist")
-          printf '<?xml version="1.0" encoding="UTF-8"?><plist version="1.0"><dict><key>com.apple.security.application-groups</key><array><string>%s</string></array></dict></plist>' "$GROUP" > ent.plist
-          codesign -f -s - --entitlements ent.plist "$APP/PlugIns/ExpressiveKeyboard.appex"
-          codesign -f -s - --entitlements ent.plist "$APP"
-          mkdir -p Payload && cp -R "$APP" Payload/ && zip -qry9 out/Expressive.ipa Payload
-          ls -la out
-      - name: Save to the build branch
-        if: always()
-        run: |
-          cd out && git init -q -b build && git add -A
-          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Build ${GITHUB_SHA::7}"
-          for i in 1 2 3 4 5 6; do
-            git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" build && exit 0
-            sleep 15
-          done
-          exit 1
   try:
+    strategy:
+      fail-fast: false
+      matrix:
+        v: [0, 1]
     runs-on: macos-26-intel
     timeout-minutes: 75
     steps:
@@ -48,6 +22,7 @@ jobs:
         timeout-minutes: 65
         run: |
           mkdir -p /tmp/shots out
+          sed -i '' 's/static let variant = 0/static let variant = ${{ matrix.v }}/' Keyboard/KeyboardViewController.swift; grep 'static let variant' Keyboard/KeyboardViewController.swift
           for h in media i; do curl -sS -m 40 -o /dev/null -w "$h %{http_code} %{size_download} bytes %{time_total}s %{content_type}\n" "https://$h.giphy.com/media/Ju7l5y9osyymQ/200w_d.gif"; done > out/net.txt 2>&1 || true
           UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
           xcrun simctl list devices available | grep "$UDID"
@@ -63,18 +38,18 @@ jobs:
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
             CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testReopening -collect-test-diagnostics never -retry-tests-on-failure -test-iterations 2 test-without-building >> out/test.log 2>&1 && R=0 || R=$?
           grep -E '^(TYPED|OURS|TOOL|GLOBE|SETTINGS|HEIGHTS)|error:|passed|failed' out/test.log | sort -u | head -40
-          date; perl -e 'alarm 240; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 25m --style compact --predicate 'subsystem == "ek" OR (process == "ExpressiveKeyboard" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
+          date; perl -e 'alarm 240; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 25m --style compact --predicate 'subsystem == "ek" OR (process == "ExpressiveKeyboard" AND messageType >= 16) OR ((process == "Expressive" OR process == "SpringBoard") AND messageType >= 16 AND (eventMessage CONTAINS[c] "keyboard" OR eventMessage CONTAINS[c] "extension"))' > /tmp/kb.log 2>&1 || true
           tail -c 400000 /tmp/kb.log > out/keyboard.log
           exit $R
-      - name: Save to the try-results branch
+      - name: Save to the lab-${{ matrix.v }} branch
         if: always()
         run: |
           mkdir -p out/shots out/crash; cp /tmp/shots/*.png out/shots/ 2>/dev/null || true
           cp ~/Library/Logs/DiagnosticReports/*xpressive*.ips out/crash/ 2>/dev/null || true
-          cd out && git init -q -b try-results && git add -A
+          cd out && git init -q -b lab-${{ matrix.v }} && git add -A
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Build ${GITHUB_SHA::7}"
           for i in 1 2 3 4 5 6; do
-            git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" try-results && exit 0
+            git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" lab-${{ matrix.v }} && exit 0
             sleep 15
           done
           exit 1
