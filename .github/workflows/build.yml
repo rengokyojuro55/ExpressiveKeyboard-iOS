@@ -1,24 +1,25 @@
 name: iOS build
-on: [push, workflow_dispatch]
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: ios-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   build:
     runs-on: macos-26-intel
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Compile for iPhone
         run: |
-          set -o pipefail
-          xcodebuild -version
+          mkdir -p out
           xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Release \
-            -destination 'generic/platform=iOS' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 \
-            || { grep -E 'error:' build.log | sort -u; tail -15 build.log; exit 1; }
-          tail -3 build.log
+            -destination 'generic/platform=iOS' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO build > out/build.log 2>&1 \
+            || { grep -E 'error:' out/build.log | sort -u; tail -15 out/build.log; exit 1; }
       - name: Package the .ipa
         run: |
           APP=dd/Build/Products/Release-iphoneos/Expressive.app
@@ -26,13 +27,33 @@ jobs:
           printf '<?xml version="1.0" encoding="UTF-8"?><plist version="1.0"><dict><key>com.apple.security.application-groups</key><array><string>%s</string></array></dict></plist>' "$GROUP" > ent.plist
           codesign -f -s - --entitlements ent.plist "$APP/PlugIns/ExpressiveKeyboard.appex"
           codesign -f -s - --entitlements ent.plist "$APP"
-          mkdir -p Payload && cp -R "$APP" Payload/ && zip -qry Expressive-unsigned.ipa Payload
-          ls -la Expressive-unsigned.ipa
-      - uses: actions/upload-artifact@v4
+          mkdir -p Payload && cp -R "$APP" Payload/ && zip -qry9 out/Expressive.ipa Payload
+          ls -la out
+      - name: Try it on a simulated iPhone
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          mkdir -p /tmp/shots
+          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
+          xcrun simctl list devices available | grep "$UDID"
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
+          xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES build-for-testing > out/test.log 2>&1 || { grep -E 'error:' out/test.log | sort -u; exit 1; }
+          xcrun simctl install "$UDID" dd/Build/Products/Debug-iphonesimulator/Expressive.app
+          ID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)
+          xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "$ID" "it_IT@sw=QWERTY;hw=Automatic" "emoji@sw=Emoji"
+          xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array it-IT
+          xcrun simctl spawn "$UDID" defaults write -g AppleLocale it_IT
+          xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
+          TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES test-without-building >> out/test.log 2>&1; R=$?
+          grep -E 'TYPED|error:|passed|failed' out/test.log | sort -u | head -40
+          exit $R
+      - name: Save the results on the build branch
         if: always()
-        with:
-          name: Expressive
-          path: |
-            Expressive-unsigned.ipa
-            build.log
-          if-no-files-found: ignore
+        run: |
+          mkdir -p out/shots; cp /tmp/shots/*.png out/shots/ 2>/dev/null || true
+          mkdir -p out/crash; cp ~/Library/Logs/DiagnosticReports/Expressive*.ips out/crash/ 2>/dev/null || true
+          cd out && git init -q -b build && git add -A
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Build ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" build

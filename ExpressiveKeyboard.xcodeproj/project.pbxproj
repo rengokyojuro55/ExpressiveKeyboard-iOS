@@ -19,6 +19,13 @@
 			remoteGlobalIDString = BA34EA40525A4379ADD78522;
 			remoteInfo = Keyboard;
 		};
+		04D9379C3231D074B070E8DF = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC844ABCCFC0D132D087C1C;
+			proxyType = 1;
+			remoteGlobalIDString = D2A57DC1D883FD21FB995169;
+			remoteInfo = Expressive;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -44,6 +51,7 @@
 		B672E194D77554BCA566DDD2 /* Keyboard-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Keyboard-Info.plist"; sourceTree = "<group>"; };
 		DAD9C788DB413C00F39478F7 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
 		78E828588C5E46BC1D297DA2 /* Keyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Keyboard.entitlements; sourceTree = "<group>"; };
+		B32BDD5F9E06012F8DC39A7D /* UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -67,6 +75,11 @@
 			path = Core;
 			sourceTree = "<group>";
 		};
+		2C567166D8F325609771D851 /* UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -84,6 +97,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		6F684EF9ACA3FAEC9DC17E1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -94,6 +114,7 @@
 				C9ED46DA3CA4791C10F255A9 /* Keyboard */,
 				A01B5CB932856B6168E43F89 /* Shared */,
 				5624E3F01804C9A0FC687E23 /* Core */,
+				2C567166D8F325609771D851 /* UITests */,
 				32BB636196F91ED59D7A4919 /* Assets */,
 				2245023265AE4CF87D02C8B6 /* Config */,
 				86024CAD1E83101D97359D73 /* Products */,
@@ -117,6 +138,7 @@
 			children = (
 				B9C486CBBD4C5E82DD1534B6 /* Expressive.app */,
 				AB4B475A80906508EB6A6388 /* ExpressiveKeyboard.appex */,
+				B32BDD5F9E06012F8DC39A7D /* UITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -169,6 +191,27 @@
 			productReference = AB4B475A80906508EB6A6388 /* ExpressiveKeyboard.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
+		4C70860B40F8D4EBB1E3E0F0 /* UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84BAF9CBB0B4907FBFB4EB13;
+			buildPhases = (
+				FB06689EBCD71B83233D8CF6,
+				6F684EF9ACA3FAEC9DC17E1F,
+				A5F175586A8A4B64AAD615B9,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE92263BAE764B7467034BD4,
+			);
+			fileSystemSynchronizedGroups = (
+				2C567166D8F325609771D851 /* UITests */,
+			);
+			name = UITests;
+			productName = UITests;
+			productReference = B32BDD5F9E06012F8DC39A7D /* UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -178,6 +221,11 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4C70860B40F8D4EBB1E3E0F0 = {
+						TestTargetID = D2A57DC1D883FD21FB995169;
+					};
+				};
 			};
 			buildConfigurationList = 2D6CADEF21B99EA5E890ABE8;
 			developmentRegion = it;
@@ -196,6 +244,7 @@
 			targets = (
 				D2A57DC1D883FD21FB995169 /* Expressive */,
 				BA34EA40525A4379ADD78522 /* Keyboard */,
+				4C70860B40F8D4EBB1E3E0F0 /* UITests */,
 			);
 		};
 /* End PBXProject section */
@@ -216,6 +265,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A5F175586A8A4B64AAD615B9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -233,6 +289,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FB06689EBCD71B83233D8CF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -240,6 +303,11 @@
 			isa = PBXTargetDependency;
 			target = BA34EA40525A4379ADD78522 /* Keyboard */;
 			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+		EE92263BAE764B7467034BD4 = {
+			isa = PBXTargetDependency;
+			target = D2A57DC1D883FD21FB995169 /* Expressive */;
+			targetProxy = 04D9379C3231D074B070E8DF;
 		};
 /* End PBXTargetDependency section */
 
@@ -372,6 +440,26 @@
 			};
 			name = Release;
 		};
+		3DFE3D7A171097592CB00D6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(EK_BUNDLE).uitests";
+				PRODUCT_NAME = UITests;
+				TEST_TARGET_NAME = Expressive;
+			};
+			name = Debug;
+		};
+		BACEEBEBC179D3CDB726F5CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(EK_BUNDLE).uitests";
+				PRODUCT_NAME = UITests;
+				TEST_TARGET_NAME = Expressive;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -398,6 +486,15 @@
 			buildConfigurations = (
 				87221652A79FC3C9B04CDE0B /* Debug */,
 				DCF0D7D2CD120BF42580D43F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84BAF9CBB0B4907FBFB4EB13 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DFE3D7A171097592CB00D6A /* Debug */,
+				BACEEBEBC179D3CDB726F5CB /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
