@@ -24,41 +24,49 @@ final class KeyboardTests: XCTestCase {
     private func touch(_ e: XCUIElement) { e.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() }
     private var ours: Bool { any(app, ["Funzioni", "Tools", "Indietro", "Back"]).exists && any(app, ["?123"]).exists }
 
-    /// Turns the keyboard on the way a person does: the app's page in Settings, Keyboards, both switches.
+    /// Turns the keyboard on the way a person does: Settings, General, Keyboard, Keyboards.
     private func enableKeyboard() {
         let settings = XCUIApplication(bundleIdentifier: "com.apple.Preferences")
-        let open = any(app, ["Apri Impostazioni", "Open Settings"])
-        if open.waitForExistence(timeout: 10) { touch(open) }
-        guard settings.wait(for: .runningForeground, timeout: 20) else { print("SETTINGS did not open"); return }
+        settings.launch()
         sleep(4)
-        shot("s1-settings")
-        let row = any(settings, ["Keyboards", "Tastiere"])
-        print("SETTINGS keyboards row \(row.waitForExistence(timeout: 10))")
-        guard row.exists else { print("SETTREE " + settings.debugDescription); return }
-        touch(row)
-        sleep(3)
-        for i in 0..<2 {
-            let sw = settings.switches.matching(NSPredicate(format: "value == '0'")).firstMatch
-            guard sw.waitForExistence(timeout: 5) else { print("SETTINGS switch \(i) not found"); break }
-            print("SETTINGS turn on \(sw.label)")
+        func go(_ names: [String], partly: Bool = false) -> Bool {
+            let p = partly ? NSPredicate(format: "label BEGINSWITH %@ OR label BEGINSWITH %@", names[0], names[names.count - 1]) : NSPredicate(format: "label IN %@", names)
+            for _ in 0..<5 {
+                for q in [settings.buttons, settings.cells, settings.staticTexts] {
+                    let e = q.matching(p).firstMatch
+                    if e.exists, e.frame.maxY < settings.frame.maxY - 60, e.frame.minY > 90 { touch(e); sleep(3); print("SETTINGS \(names[0]) ok"); return true }
+                }
+                settings.swipeUp()
+                sleep(1)
+            }
+            print("SETTINGS \(names[0]) not found")
+            print("SETTREE " + settings.debugDescription)
+            shot("s-missing-\(names[0])")
+            return false
+        }
+        guard go(["Generali", "General"]), go(["Tastiera", "Keyboard"]), go(["Tastiere", "Keyboards"], partly: true) else { return }
+        shot("s1-keyboards")
+        if !settings.staticTexts.matching(NSPredicate(format: "label CONTAINS 'Expressive'")).firstMatch.exists {
+            guard go(["Aggiungi nuova tastiera", "Add New Keyboard"], partly: true), go(["Expressive"], partly: true) else { return }
+        }
+        guard go(["Expressive"], partly: true) else { return }
+        let sw = settings.switches.firstMatch
+        print("SETTINGS full access switch \(sw.waitForExistence(timeout: 5)) \(sw.value ?? "")")
+        if sw.exists, "\(sw.value ?? "")" == "0" {
             sw.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
             sleep(2)
             for a in [settings, XCUIApplication(bundleIdentifier: "com.apple.springboard")] {
-                let ok = a.alerts.buttons.matching(NSPredicate(format: "label IN %@", ["Allow", "Consenti"])).firstMatch
-                if ok.waitForExistence(timeout: 3) { ok.tap(); break }
+                let ok = a.buttons.matching(NSPredicate(format: "label IN %@", ["Allow", "Consenti"])).firstMatch
+                if ok.waitForExistence(timeout: 4) { ok.tap(); print("SETTINGS allowed"); break }
             }
-            sleep(1)
+            sleep(2)
         }
-        shot("s2-switches")
-        print("SETTREE " + settings.debugDescription)
+        shot("s2-access")
     }
 
     func testTyping() throws {
         continueAfterFailure = true
-        app.launch()
-        sleep(3)
         enableKeyboard()
-        app.terminate()
         app.launch()
         sleep(3)
         shot("1-home")
@@ -67,7 +75,7 @@ final class KeyboardTests: XCTestCase {
         field.tap()
         sleep(4)
         for _ in 0..<4 where !ours {
-            let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
+            let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard", "Emoji"])
             guard globe.waitForExistence(timeout: 3) else { print("GLOBE not found"); break }
             touch(globe)
             sleep(4)

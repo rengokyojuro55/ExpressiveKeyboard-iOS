@@ -57,10 +57,13 @@ jobs:
           xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "it_IT@sw=QWERTY;hw=Automatic" "emoji@sw=Emoji"
           xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array it-IT
           xcrun simctl spawn "$UDID" defaults write -g AppleLocale it_IT
+          xcrun simctl spawn "$UDID" pluginkit -e use -i "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)" || true
           xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
-            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testTyping test-without-building >> out/test.log 2>&1; R=$?
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testTyping -collect-test-diagnostics never test-without-building >> out/test.log 2>&1; R=$?
           grep -E '^(TYPED|OURS|TOOL|GLOBE|SETTINGS)|error:|passed|failed' out/test.log | sort -u | head -40
+          perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 12m --style compact --predicate 'process == "ExpressiveKeyboard" OR (process == "Expressive" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
+          tail -c 400000 /tmp/kb.log > out/keyboard.log
           exit $R
       - name: Save to the try-results branch
         if: always()
