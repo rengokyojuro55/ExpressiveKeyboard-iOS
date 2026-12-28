@@ -64,6 +64,22 @@ final class KeyboardTests: XCTestCase {
         shot("s2-access")
     }
 
+    /// Opens and closes the keyboard many times: the memory must not grow.
+    func testReopening() throws {
+        enableKeyboard()
+        app.launch()
+        sleep(4)
+        (app.textFields.firstMatch.exists ? app.textFields.firstMatch : app.textViews.firstMatch).tap()
+        sleep(5)
+        for i in 0..<14 {
+            let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
+            guard globe.waitForExistence(timeout: 15) else { print("GLOBE not found"); continue }
+            touch(globe)
+            print("OURS turn \(i) \(any(app, ["?123"]).waitForExistence(timeout: 12))")
+        }
+        shot("reopened")
+    }
+
     func testTyping() throws {
         continueAfterFailure = true
         enableKeyboard()

@@ -70,7 +70,7 @@ enum Gifs {
 
     private static let builtIn: [(String, String, String)] = [
         ("Ju7l5y9osyymQ", "Dance", "dance"), ("3o7abKhOpu0NwenH3O", "Thumbs up", "yes"), ("l0MYt5jPR6QX5pnqM", "Party", "party celebrate"), ("26ufdipQqU2lhNA4g", "Mind blown", "wow"),
-        ("5GoVLqeAOo6PK", "Excited", "wow"), ("QMHoU66sBXqqLqYvGO", "This is fine", "meme"), ("YnkMcHgNIMW4Yfmjxr", "Stonks", "meme"), ("3o7527pa7qs9kCG78A", "Confused dog", "thinking"),
+        ("QMHoU66sBXqqLqYvGO", "This is fine", "meme"), ("YnkMcHgNIMW4Yfmjxr", "Stonks", "meme"), ("3o7527pa7qs9kCG78A", "Confused dog", "thinking"),
         ("d3mlE7uhX8KFgEmY", "Smart", "thinking"), ("10UeedrT5MIfPG", "Laughing", "lol funny"), ("7rj2ZgttvgomY", "Slow clap", "party celebrate"), ("JIX9t2j0ZTN9S", "Cat typing", "cute cat"),
         ("MDJ9IbxxvDUQM", "Cat kiss", "cute cat"), ("VbnUQpnihPSIgIXuZv", "Computer cat", "cute cat"), ("3M4NpbLCTxBqU", "Hug", "love"), ("l4pTdcifPZLpDjL1e", "Hearts", "love")]
 

@@ -7,8 +7,8 @@ final class KeyboardViewController: UIInputViewController {
     private let stage = UIView()
     private let overlay = OverlayView()
     private let backdrop = BackdropView()
-    private var header: UIHostingController<HeaderView>!
-    private var body: UIHostingController<PanelHost>!
+    private var header: UIHostingController<AnyView>!
+    private var body: UIHostingController<AnyView>!
     private var height: NSLayoutConstraint?
     private var opened = false
     private var laidHeight: CGFloat = 0
@@ -28,8 +28,8 @@ final class KeyboardViewController: UIInputViewController {
         canvas.popupLayer = stage
         canvas.onTouch = { [weak self] p in self?.spark(p) }
         stage.addSubview(backdrop)
-        header = UIHostingController(rootView: HeaderView(model: model))
-        body = UIHostingController(rootView: PanelHost(model: model))
+        header = UIHostingController(rootView: AnyView(HeaderView(model: model)))
+        body = UIHostingController(rootView: AnyView(PanelHost(model: model)))
         if #available(iOS 16.4, *) { header.safeAreaRegions = []; body.safeAreaRegions = [] }
         let hosts: [UIViewController] = [header!, body!]
         for h in hosts {
@@ -48,7 +48,12 @@ final class KeyboardViewController: UIInputViewController {
         updateLayout()
     }
 
-    deinit { mark("controller gone") }
+    deinit {
+        // SwiftUI may outlive the keyboard: without its content the model is freed too
+        header?.rootView = AnyView(EmptyView())
+        body?.rootView = AnyView(EmptyView())
+        mark("controller gone")
+    }
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
