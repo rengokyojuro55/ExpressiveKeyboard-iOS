@@ -1,0 +1,101 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-28 19:27:36.500 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 71625 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x7d
+2026-12-28 19:27:39.411 E  ExpressiveKeyboard[19004:10323] [com.apple.PlugInKit:lifecycle] WARNING: Did not receive handshake message from the host after waiting ~2 seconds. THIS MAY BE A SPURIOUS LAUNCH OF THE PLUGIN due to a message to an XPC endpoint other than the main service endpoint, or the CPU is highly contended and this extension or its host is not getting enough CPU time.
+2026-12-28 19:27:44.982 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 19:27:55.499 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 40MB load it
+2026-12-28 19:27:55.669 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 50MB loaded
+2026-12-28 19:27:57.738 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 50MB height asked 304.0 got 461.0 UIInputView mask 18 tamic true
+2026-12-28 19:27:59.210 Df ExpressiveKeyboard[19004:10480] [ek:mark] MARK 51MB emoji 1920 of 3781 sprites
+2026-12-28 19:28:03.513 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 49MB controller gone
+2026-12-28 19:28:03.530 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 49MB model gone
+2026-12-28 19:28:06.512 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 49MB LEFT root
+2026-12-28 19:28:08.752 E  ExpressiveKeyboard[19004:10767] [com.apple.BoardServices:XPCErrors] [S:2] Error received: Connection invalidated.
+2026-12-28 19:29:33.009 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 19:29:44.378 E  ExpressiveKeyboard[19004:10ed8] [com.apple.BoardServices:XPCErrors] [S:4] Error received: Connection invalidated.
+2026-12-28 19:29:47.409 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 19:29:49.868 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 61MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 19:29:53.340 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB controller gone
+2026-12-28 19:29:53.352 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB model gone
+2026-12-28 19:29:56.377 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 58MB LEFT root
+2026-12-28 19:30:06.241 E  ExpressiveKeyboard[19004:10fe5] [com.apple.BoardServices:XPCErrors] [S:5] Error received: Connection invalidated.
+2026-12-28 19:30:06.813 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 19:30:09.447 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 61MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 19:30:14.514 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB controller gone
+2026-12-28 19:30:14.529 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB model gone
+2026-12-28 19:30:17.644 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB LEFT root
+2026-12-28 19:30:19.747 E  ExpressiveKeyboard[19004:11455] [com.apple.BoardServices:XPCErrors] [S:6] Error received: Connection invalidated.
+2026-12-28 19:30:30.600 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 19:30:33.462 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 19:31:31.665 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB controller gone
+2026-12-28 19:31:31.680 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB model gone
+2026-12-28 19:33:56.658 E  ExpressiveKeyboard[19004:12ebd] [com.apple.BoardServices:XPCErrors] [S:7] Error received: Connection invalidated.
+2026-12-28 19:33:56.658 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 59MB LEFT root
+2026-12-28 19:33:57.061 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 19:34:00.487 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 19:34:41.264 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key c 38 x0.1ms
+2026-12-28 19:34:48.563 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key i 4 x0.1ms
+2026-12-28 19:34:57.992 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key a 231 x0.1ms
+2026-12-28 19:35:08.311 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key p 3 x0.1ms
+2026-12-28 19:35:19.026 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key Italiano 153 x0.1ms
+2026-12-28 19:35:30.094 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key ?123 166 x0.1ms
+2026-12-28 19:35:42.090 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key ABC 114 x0.1ms
+2026-12-28 19:35:51.913 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key i 4 x0.1ms
+2026-12-28 19:36:01.928 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key o 2 x0.1ms
+2026-12-28 19:36:12.179 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key Italiano 10 x0.1ms
+2026-12-28 19:36:21.962 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key o 7 x0.1ms
+2026-12-28 19:36:29.465 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key Italiano 23 x0.1ms
+2026-12-28 19:36:39.745 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key f 4 x0.1ms
+2026-12-28 19:36:49.162 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key a 6 x0.1ms
+2026-12-28 19:36:55.845 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key m 4 x0.1ms
+2026-12-28 19:37:03.247 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key e 3 x0.1ms
+2026-12-28 19:37:10.513 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 63MB key Italiano 7 x0.1ms
+2026-12-28 19:37:21.194 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB panel emoji
+2026-12-28 19:37:21.194 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 62MB key emoji 486 x0.1ms
+2026-12-28 19:37:47.621 E  ExpressiveKeyboard[19004:102f2] [com.apple.UIKit:SystemGestureGate] <0x101fbac80> Gesture: System gesture gate timed out.
+2026-12-28 19:38:04.783 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 77MB panel keyboard
+2026-12-28 19:38:20.063 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 70MB tool plugins
+2026-12-28 19:38:20.065 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 70MB panel plugins
+2026-12-28 19:38:28.768 E  ExpressiveKeyboard[19004:102f2] [com.apple.UIKit:SystemGestureGate] <0x101fbac80> Gesture: System gesture gate timed out.
+2026-12-28 19:38:42.066 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 72MB panel keyboard
+2026-12-28 19:38:56.145 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 70MB tool translate
+2026-12-28 19:38:56.146 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 70MB panel translate
+2026-12-28 19:38:57.450 E  ExpressiveKeyboard[19004:102f2] [com.apple.UIKit:SystemGestureGate] <0x101fbac80> Gesture: System gesture gate timed out.
+2026-12-28 19:39:40.605 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 71MB key c 95 x0.1ms
+2026-12-28 19:39:50.045 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 72MB key a 4 x0.1ms
+2026-12-28 19:40:00.264 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 73MB key s 27 x0.1ms
+2026-12-28 19:40:07.099 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 73MB key a 25 x0.1ms
+2026-12-28 19:40:26.601 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 73MB panel keyboard
+2026-12-28 19:40:45.396 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 72MB tool ai_fix
+2026-12-28 19:40:45.398 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 72MB panel ai
+2026-12-28 19:40:46.332 E  ExpressiveKeyboard[19004:102f2] [com.apple.UIKit:SystemGestureGate] <0x101fbac80> Gesture: System gesture gate timed out.
+2026-12-28 19:41:04.419 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 74MB ai proofread by LanguageTool: Ciao io o fame  -> Ciao io o fame
+2026-12-28 19:41:45.030 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 76MB panel keyboard
+2026-12-28 19:42:17.028 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 75MB tool gif
+2026-12-28 19:42:17.030 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 75MB panel gif
+2026-12-28 19:42:18.324 Df ExpressiveKeyboard[19004:1d587] [ek:mark] MARK 77MB gif 52029 bytes
+2026-12-28 19:42:18.537 Df ExpressiveKeyboard[19004:1d588] [ek:mark] MARK 76MB gif 101617 bytes
+2026-12-28 19:42:18.538 Df ExpressiveKeyboard[19004:1d588] [ek:mark] MARK 77MB gif 88790 bytes
+2026-12-28 19:42:18.540 Df ExpressiveKeyboard[19004:1d57b] [ek:mark] MARK 77MB gif 93877 bytes
+2026-12-28 19:42:18.541 Df ExpressiveKeyboard[19004:1d57b] [ek:mark] MARK 77MB gif 120655 bytes
+2026-12-28 19:42:18.541 Df ExpressiveKeyboard[19004:1d57b] [ek:mark] MARK 77MB gif 69996 bytes
+2026-12-28 19:42:18.541 Df ExpressiveKeyboard[19004:1d589] [ek:mark] MARK 77MB gif 108237 bytes
+2026-12-28 19:42:19.268 Df ExpressiveKeyboard[19004:1d587] [ek:mark] MARK 79MB gif 163634 bytes
+2026-12-28 19:44:39.567 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 80MB panel keyboard
+2026-12-28 19:45:17.378 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 78MB tool clipboard
+2026-12-28 19:45:17.389 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 78MB panel clipboard
+2026-12-28 19:45:33.014 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 78MB panel keyboard
+2026-12-28 19:46:11.846 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 76MB controller gone
+2026-12-28 19:46:11.859 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 75MB model gone
+2026-12-28 19:47:33.204 E  ExpressiveKeyboard[19004:1f2ea] [com.apple.BoardServices:XPCErrors] [S:8] Error received: Connection invalidated.
+2026-12-28 19:47:33.204 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 76MB LEFT root
+2026-12-28 19:47:33.435 E  ExpressiveKeyboard[19004:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 19:47:36.415 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 78MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 19:47:53.612 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 76MB controller gone
+2026-12-28 19:47:53.633 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 76MB model gone
+2026-12-28 19:47:56.751 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 76MB LEFT root
+2026-12-28 19:48:23.052 E  ExpressiveKeyboard[19004:21442] [com.apple.BoardServices:XPCErrors] [S:9] Error received: Connection invalidated.
+2026-12-28 19:48:26.845 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 79MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 19:49:34.501 E  ExpressiveKeyboard[19004:21d25] [com.apple.BoardServices:XPCErrors] [S:a] Error received: Connection invalidated.
+2026-12-28 19:49:34.563 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 79MB controller gone
+2026-12-28 19:49:34.581 Df ExpressiveKeyboard[19004:102f2] [ek:mark] MARK 78MB model gone
