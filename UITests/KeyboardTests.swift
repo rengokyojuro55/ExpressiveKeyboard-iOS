@@ -75,9 +75,9 @@ final class KeyboardTests: XCTestCase {
             let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
             guard globe.waitForExistence(timeout: 15) else { print("GLOBE not found"); continue }
             touch(globe)
-            print("OURS turn \(i) \(any(app, ["?123"]).waitForExistence(timeout: 12))")
+            print("OURS turn \(i) \(any(app, ["?123"]).waitForExistence(timeout: 8))")
+            shot("open-\(i)")
         }
-        shot("reopened")
     }
 
     func testTyping() throws {
