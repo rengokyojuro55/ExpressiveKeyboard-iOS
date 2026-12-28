@@ -1,0 +1,7 @@
+// The only two lines to change: an identifier of your own and your Apple team (Xcode can fill in the team for you).
+EK_BUNDLE = com.rengokyojuro55.expressivekb
+DEVELOPMENT_TEAM =
+
+EK_GROUP = group.$(EK_BUNDLE)
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
