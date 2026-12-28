@@ -1,0 +1,1408 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-28 18:38:35.543 E  SpringBoard[4132:455c] [com.apple.FrontBoard:Scene] [com.apple.SpringBoard.SceneWorkspace.FullKeyboardAccessUI:SUIS-FullKeyboardAccessUI-UIWindowSceneSessionRoleApplication:[Main] - 1] updated settings were not derived from the scene's previous settings
+2026-12-28 18:38:37.508 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Workspace] [com.apple.fullkeyboardaccess] savedCachedGUIDString=(null) currentCacheGUID=B433F1B2-8310-4AB7-BCA3-C8AE3D683D50 savedInstallInstanceID=(null) currentInstallInstanceID=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/FullKeyboardAccess.app/ savedIngestorVersionNSNumber=(null) currentIngestorVersion=5 dataStore=<FBSApplicationDataStore: 0x600000d29c80; com.apple.fullkeyboardaccess (legacy)>
+2026-12-28 18:38:37.508 E  SpringBoard[4132:455c] [com.apple.SplashBoard:FileManifest] [com.apple.fullkeyboardaccess] ID Mismatch. purging and reingesting. savedCachedGUIDString=(null) currentCacheGUID=B433F1B2-8310-4AB7-BCA3-C8AE3D683D50 savedInstallInstanceID=(null) currentInstallInstanceID=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/FullKeyboardAccess.app/ savedIngestorVersionNSNumber=(null) currentIngestorVersion=5 dataStore=<FBSApplicationDataStore: 0x600000d29c80; com.apple.fullkeyboardaccess (legacy)>
+2026-12-28 18:38:48.017 E  SpringBoard[4132:64d4] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:38:48.018 E  SpringBoard[4132:64d4] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:38:48.018 E  SpringBoard[4132:64d4] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:38:51.129 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.130 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.130 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.131 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.131 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.132 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.132 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.258 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.297 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:38:51.317 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:38:51.322 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:38:51.642 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.643 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.643 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.644 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.644 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.645 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.645 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.646 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 1;
+        allowsSuggestions = 1;
+        elements =         (
+                        {
+                bundleIdentifier = "com.apple.weather.widget";
+                containerBundleIdentifier = "com.apple.weather";
+                elementType = widget;
+                widgetIdentifier = "com.apple.weather";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.Maps.GeneralMapsWidget";
+                containerBundleIdentifier = "com.apple.Maps";
+                elementType = widget;
+                widgetIdentifier = "com.apple.Maps";
+                widgetSuggestionSource = onboarding;
+            },
+                        {
+                bundleIdentifier = "com.apple.mobilenotes.WidgetExtension";
+                containerBundleIdentifier = "com.apple.mobilenotes";
+                elementType = widget;
+                widgetIdentifier = "com.apple.mobilenotes.Fol
+2026-12-28 18:38:51.664 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:38:51.671 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:38:51.676 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:38:55.434 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 2>] (Widget) Unable to find extension for extension identity: com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension.
+2026-12-28 18:38:55.444 E  SpringBoard[4132:455c] [com.apple.chrono:ViewController] [0x102991c00-Timeline[com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension:BatteriesAvocadoWidget:systemSmall::164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--164.33w-164.33h-27
+2026-12-28 18:38:55.468 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 2>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:38:56.133 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 2>] (Widget) Unable to find extension for extension identity: com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension.
+2026-12-28 18:38:56.392 E  SpringBoard[4132:455c] [com.apple.chrono:ViewController] [0x104246600-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall::164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.Calenda
+2026-12-28 18:38:56.792 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:38:56.795 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:38:56.797 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:38:56.797 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:38:56.797 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:38:56.799 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:38:56.799 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:38:56.801 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:38:56.801 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:00.088 F  SpringBoard[4132:6582] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXNotificationManagementMAConstants with extension: plist
+2026-12-28 18:39:04.844 E  SpringBoard[4132:455c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:39:04.845 E  SpringBoard[4132:455c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:39:08.484 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:08.488 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:08.491 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:08.491 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:08.491 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:08.496 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:08.496 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:08.500 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:08.502 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:08.504 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 3>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:39:08.511 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 3>] (Widget) Unable to find extension for extension identity: com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension.
+2026-12-28 18:39:08.512 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 3>] (Widget) Unable to find extension for extension identity: com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension.
+2026-12-28 18:39:08.531 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:08.754 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Wallpaper] Error loading poster complication layout: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSUnderlyingError=0x600000e08a50 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+2026-12-28 18:39:09.117 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:09.133 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:09.141 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:09.143 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:09.143 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:09.151 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:09.153 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:09.162 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:09.169 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:14.097 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:14.099 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:14.101 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:14.101 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:14.101 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:14.103 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:14.103 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:14.104 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:14.105 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:14.105 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 4>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:39:14.106 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 4>] (Widget) Unable to find extension for extension identity: com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension.
+2026-12-28 18:39:14.112 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:40.056 E  SpringBoard[4132:65f4] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000e4ab20 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:39:40.057 E  SpringBoard[4132:65f4] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000c56280 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:39:45.990 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:45.991 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:45.993 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:45.993 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:45.993 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:45.994 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:45.995 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:45.996 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:45.996 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:45.997 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:45.998 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 5>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:39:45.999 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 5>] (Widget) Unable to find extension for extension identity: com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension.
+2026-12-28 18:39:46.605 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:46.606 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:46.607 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:46.608 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:46.609 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:46.609 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:46.610 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:46.610 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:46.611 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:46.612 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:46.613 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:46.613 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 6>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:39:48.055 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:48.055 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:48.057 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:48.058 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:48.059 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:48.059 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:48.061 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:48.061 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:48.063 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:48.064 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension - com.apple.ScreenTimeWidgetApplication
+2026-12-28 18:39:48.067 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:48.068 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 7>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:39:51.202 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:51.209 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:51.210 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:51.211 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:51.211 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:51.213 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:51.213 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:51.215 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.mobilecal.CalendarWidgetExtension - com.apple.CalendarWidget.CalendarUpNextWidget
+2026-12-28 18:39:51.240 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:51.241 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 8>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:39:56.703 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:56.704 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:56.704 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:56.711 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:56.714 E  SpringBoard[4132:455c] [com.apple.chrono:ChronoServices] [<CHSWidgetExtensionProvider: 0x6000026e5620; options: <WidgetExtensionProviderOptions:0x0000600000f32400> includeIntents=true, widgets=[includeRelevanceBacked=true, remote:none], controls=false>; widgetExtensions: 9>] (Widget) Unable to find extension for extension identity: com.apple.news::com.apple.news.widget.
+2026-12-28 18:39:57.446 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:57.446 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:57.446 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:57.448 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:39:58.615 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:58.617 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:58.617 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:39:58.620 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:01.841 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:01.841 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:01.841 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:01.844 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:06.031 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:06.031 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:06.032 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:06.033 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:08.733 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:08.733 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:08.734 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:08.735 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:20.230 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:20.230 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:20.231 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:20.232 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:21.776 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:21.776 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:21.777 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:21.778 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:24.607 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:24.607 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:24.608 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:24.610 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:27.195 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:27.195 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:27.196 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:27.197 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:27.994 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:27.995 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:27.996 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:27.997 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:31.724 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:31.724 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:31.725 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:40:31.725 E  SpringBoard[4132:455c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000209760 path=<PFServerPosterPath:0x600002668ba0 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.posterkit.provider.instance.complicationLayout.plist” couldn’t be opened because there is no such file." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.ins
+2026-12-28 18:40:55.234 E  SpringBoard[4132:65b0] [com.apple.UIKit:KeyboardArbiter] runOperations: -[_UIKeyboardArbiter handlerRequestedFocus:shouldStealKeyboard:] Failed to access <_UIKeyboardArbiterClientHandle: 0x600003a01930; [xpcservice<com.apple.Posters.WeatherPosterApp.WeatherPoster([osservice<com.apple.PosterBoard>:4661])>{vt hash: 158987416}[uuid:EB20CD6E-7300-F8AC-7D4F-D6CD30C57F11]{definition:com.apple.Posters.WeatherPosterApp.WeatherPoster[extension][client]}:6457] <(null)>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: NO> remote service: Error Domain=NSCocoaErrorDomain Code=4097 "connection from pid 6457 on mach service named com.apple.UIKit.KeyboardManagement.hosted" UserInfo={NSDebugDescription=connection from pid 6457 on mach service named com.apple.UIKit.KeyboardManagement.hosted}
+2026-12-28 18:42:12.331 E  SpringBoard[4132:65b0] [com.apple.launchservices:appinstallation] could not make proxies from uuids in optimized path! Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=4F4988E6-26EB-44AB-8C2F-6676635F3474, IS=false}
+2026-12-28 18:42:12.957 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:42:12.969 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:42:12.983 E  SpringBoard[4132:455c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:42:13.635 E  SpringBoard[4132:455c] [com.apple.chrono:ViewController] [0x104246600-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "The file “systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--0.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobil
+2026-12-28 18:42:14.086 F  SpringBoard[4132:63a2] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:42:14.091 F  SpringBoard[4132:63a2] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:42:14.095 F  SpringBoard[4132:63a2] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:42:14.097 F  SpringBoard[4132:63a2] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:42:14.107 F  SpringBoard[4132:63a2] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:43:13.749 E  SpringBoard[7141:7b5c] [com.apple.FrontBoard:Scene] [com.apple.SpringBoard.SceneWorkspace.FullKeyboardAccessUI:SUIS-FullKeyboardAccessUI-UIWindowSceneSessionRoleApplication:[Main] - 1] updated settings were not derived from the scene's previous settings
+2026-12-28 18:43:30.002 E  SpringBoard[7141:7f3b] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:43:30.002 E  SpringBoard[7141:7f3b] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:43:30.003 E  SpringBoard[7141:7f3b] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:43:36.483 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:43:36.996 E  SpringBoard[7141:7d96] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000e3eb50 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:43:39.838 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:Icon] Default intent asked for but not provided: com.apple.Batteries.BatteriesAvocadoWidgetExtension - BatteriesAvocadoWidget
+2026-12-28 18:43:39.858 E  SpringBoard[7141:7b5c] [com.apple.chrono:ViewController] [0x10d8ede00-Timeline[com.apple.Batteries::com.apple.Batteries.BatteriesAvocadoWidgetExtension:BatteriesAvocadoWidget:systemSmall::164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--15191454357020223618.dark.private-exception.snapshot” perché non c’è un file di quel tipo." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAvocadoWidget/systemSmall--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--15191454357020223618.dark.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.Batteries.BatteriesAvocadoWidgetExtension/BatteriesAv
+2026-12-28 18:43:40.256 F  SpringBoard[7141:7fee] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:43:40.262 F  SpringBoard[7141:7fee] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:43:40.774 F  SpringBoard[7141:7fee] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:43:40.922 E  SpringBoard[7141:7b5c] [com.apple.chrono:ViewController] [0x10e019200-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--1158137964520310770.light.private-exception.snapshot” perché non c’è un file di quel tipo." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--1158137964520310770.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.
+2026-12-28 18:43:41.024 F  SpringBoard[7141:7fee] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:43:41.123 F  SpringBoard[7141:7fee] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:43:49.615 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:Wallpaper] Error loading poster complication layout: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSUnderlyingError=0x600000d9fc60 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+2026-12-28 18:43:50.183 F  SpringBoard[7141:7d94] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXNotificationManagementMAConstants with extension: plist
+2026-12-28 18:43:56.452 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:43:56.453 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:44:06.253 E  SpringBoard[7141:7fee] [com.apple.FrontBoard:Watchdog] [xpcservice<com.apple.MercuryPoster([osservice<com.apple.SpringBoard>:7141])>{vt hash: 126936722}[uuid:00000000-0000-0000-0000-000000000001]{definition:com.apple.MercuryPoster[extension][client]}:7291] Watchdog <FBProcessWatchdog: 0x60000267e7c0; name: scene-create; time: 10.0s> provision violated: <FBSProcessResourceProvision: 0x600003027d50; allowance: <; FBSProcessResourceAllowance; type: realTime; timeValue: 10.0s>>
+2026-12-28 18:44:06.255 E  SpringBoard[7141:7fee] [com.apple.FrontBoard:Common] Not terminating "xpcservice<com.apple.MercuryPoster([osservice<com.apple.SpringBoard>:7141])>{vt hash: 126936722}[uuid:00000000-0000-0000-0000-000000000001]{definition:com.apple.MercuryPoster[extension][client]}:7291" for violated provision because: "foreground watchdogs are disabled in the simulator"
+2026-12-28 18:44:36.344 E  SpringBoard[7141:7d96] [com.apple.UserNotificationsKit:Dispatch] Failed to retrieve bundle record for bundle ID 'com.apple.Home': Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=156, _LSFunction=+[LSBundleRecord bundleRecordWithBundleIdentifier:allowPlaceholder:error:], _LSFile=LSBundleRecord.mm, NSUnderlyingError=0x600000da57a0 {Error Domain=NSOSStatusErrorDomain Code=-10814 "Unable to find this application extension record in the Launch Services database." UserInfo={_LSLine=652, _LSFunction=_LSPluginFindWithPlatformInfo, _LSFile=LSPluginBundle.mm, NSDebugDescription=Unable to find this application extension record in the Launch Services database., SK=com.apple.Home, IS=false}}}
+2026-12-28 18:45:10.431 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:18.371 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:21.787 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:24.245 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:25.885 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:37.641 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:38.753 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:44.739 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:45.728 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:45:53.001 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:46:06.135 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:47:35.772 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:47:35.782 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:47:35.791 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:Common] could not make icon from representation: (
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.mobilecal.CalendarWidgetExtension";
+        containerBundleIdentifier = "com.apple.mobilecal";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.CalendarWidget.CalendarUpNextWidget";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.weather.widget";
+        containerBundleIdentifier = "com.apple.weather";
+        elementType = widget;
+        gridSize = small;
+        iconType = custom;
+        widgetIdentifier = "com.apple.weather";
+    },
+        {
+        allowsExternalSuggestions = 0;
+        allowsSuggestions = 1;
+        bundleIdentifier = "com.apple.news.widget";
+        containerBundleIdentifier = "com.apple.news";
+        elementType = widget;
+        gridSize = newsLargeTall;
+        iconType = custom;
+        widgetIdentifier =
+2026-12-28 18:47:36.692 E  SpringBoard[7141:7b5c] [com.apple.chrono:ViewController] [0x10e019200-Timeline[com.apple.mobilecal::com.apple.mobilecal.CalendarWidgetExtension:com.apple.CalendarWidget.CalendarUpNextWidget:systemSmall:2474718758988609311:164.33/164.33/27.94:(null)~(null)]] Failed to create image NSData: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--1158137964520310770.light.private-exception.snapshot” perché non c’è un file di quel tipo." UserInfo={NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.apple.chrono/snapshot-cache/com.apple.mobilecal.CalendarWidgetExtension/com.apple.CalendarWidget.CalendarUpNextWidget/systemSmall--2474718758988609311--164.33w-164.33h-27.94r-1VTNgEwDUstZ1uS6fX0#4whja22jdasM+9uwBap5KvY=--1158137964520310770.light.private-exception.snapshot, NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Caches/com.
+2026-12-28 18:47:37.174 F  SpringBoard[7141:7f1c] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:47:37.197 F  SpringBoard[7141:7f1c] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:47:37.214 F  SpringBoard[7141:7f1c] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:47:37.221 F  SpringBoard[7141:7f1c] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:47:37.604 F  SpringBoard[7141:7f1c] [com.apple.duetexpertd.atx:general] ATXAssets2 - could not find path for resource: ATXDefaultHomeScreenItemUpdater with extension: plist
+2026-12-28 18:49:22.634 E  SpringBoard[7141:ba7a] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x6000039fa8a0; [app<com.apple.Preferences((null))>:12476] <<UIKBArbiterClientFocusContext: 0x600000536180; contextID = e5db3491; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.apple.Preferences-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES>] Acquiring focus timer elapsed, clearing acquiring focus state
+2026-12-28 18:49:30.936 E  SpringBoard[7141:a9e8] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x6000039fa8a0; [app<com.apple.Preferences((null))>:12476] <<UIKBArbiterClientFocusContext: 0x6000003ef220; contextID = e5db3491; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.apple.Preferences-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES>] timed out with 1 assertions remaining, disconnecting
+2026-12-28 18:49:30.937 E  SpringBoard[7141:a9e8] [com.apple.UIKit:KeyboardArbiter] runOperations: -[_UIKeyboardArbiter handlerRequestedFocus:shouldStealKeyboard:] Failed to access <_UIKeyboardArbiterClientHandle: 0x6000039fa8a0; [app<com.apple.Preferences((null))>:12476] <<UIKBArbiterClientFocusContext: 0x6000003ef220; contextID = e5db3491; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.apple.Preferences-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES> remote service: Error Domain=NSCocoaErrorDomain Code=4099 "The connection from pid 12476 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process." UserInfo={NSDebugDescription=The connection from pid 12476 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process.}
+2026-12-28 18:50:26.403 E  SpringBoard[7141:bca8] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x600003a08680; [app<com.apple.Preferences((null))>:12476] <<UIKBArbiterClientFocusContext: 0x6000004d7c60; contextID = e5db3491; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.apple.Preferences-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES>] Acquiring focus timer elapsed, clearing acquiring focus state
+2026-12-28 18:50:36.550 E  SpringBoard[7141:bacd] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x600003a08680; [app<com.apple.Preferences((null))>:12476] <<UIKBArbiterClientFocusContext: 0x6000004f08c0; contextID = e5db3491; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.apple.Preferences-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES>] Acquiring focus timer elapsed, clearing acquiring focus state
+2026-12-28 18:51:11.267 E  SpringBoard[7141:bca8] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:11.268 E  SpringBoard[7141:bca8] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:11.269 E  SpringBoard[7141:bca8] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:51:12.896 E  SpringBoard[7141:bca8] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:12.897 E  SpringBoard[7141:bca8] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:12.899 E  SpringBoard[7141:bca8] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:51:13.535 E  SpringBoard[7141:a9d4] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:13.535 E  SpringBoard[7141:a9d4] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:13.538 E  SpringBoard[7141:a9d4] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:51:14.638 E  SpringBoard[7141:b8bc] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:14.638 E  SpringBoard[7141:b8bc] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCategory in Info.plist
+2026-12-28 18:51:14.638 E  SpringBoard[7141:b8bc] [com.apple.UserNotificationsUI:Extensions] Invalid value for UNNotificationExtensionCustomSectionIdentifier in Info.plist
+2026-12-28 18:51:33.277 E  SpringBoard[7141:d0b6] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x600003a030c0; [app<com.rengokyojuro55.expressivekb((null))>:14121] <<UIKBArbiterClientFocusContext: 0x6000005518a0; contextID = 37d08290; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.rengokyojuro55.expressivekb-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES>] Acquiring focus timer elapsed, clearing acquiring focus state
+2026-12-28 18:51:35.146 E  Expressive[14121:cda8] [com.apple.UIKit:UIFocus] UIKeyboardLayoutStar implements focusItemsInRect: - caching for linear focus movement is limited as long as this view is on screen.
+2026-12-28 18:51:36.356 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.393 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.394 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.398 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.420 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.422 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.425 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.438 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.441 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.449 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.472 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.474 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.496 E  SpringBoard[7141:7b5c] [com.apple.FrontBoard:Common] [(FBSceneManager):com.apple.UIKit.remote-keyboard] updated client settings were not derived from the scene's previous client settings
+2026-12-28 18:51:36.811 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.813 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.824 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.826 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.878 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.888 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.890 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.925 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.930 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:36.935 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:46.375 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:46.396 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:46.413 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:46.432 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:46.461 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:46.467 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:46.475 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:47.268 E  Expressive[14121:d3a9] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:51:47.877 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 71625 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x7d
+2026-12-28 18:51:50.767 E  ExpressiveKeyboard[14792:d468] [com.apple.PlugInKit:lifecycle] WARNING: Did not receive handshake message from the host after waiting ~2 seconds. THIS MAY BE A SPURIOUS LAUNCH OF THE PLUGIN due to a message to an XPC endpoint other than the main service endpoint, or the CPU is highly contended and this extension or its host is not getting enough CPU time.
+2026-12-28 18:51:52.555 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:51:52.591 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:52.601 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:52.607 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:52.615 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:52.622 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:52.625 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:52.628 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:51:53.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 18MB LIFE load
+2026-12-28 18:51:58.389 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 35MB beat
+2026-12-28 18:52:01.666 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:01.675 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:01.682 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:01.709 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:01.727 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:01.732 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:01.738 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:01.856 E  Expressive[14121:d511] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:52:02.062 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 35MB LIFE load
+2026-12-28 18:52:02.696 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 39MB LIFE willAppear
+2026-12-28 18:52:02.754 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 40MB load it
+2026-12-28 18:52:02.908 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB loaded
+2026-12-28 18:52:02.936 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB LIFE didAppear
+2026-12-28 18:52:02.967 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:02.976 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:02.989 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:03.009 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:03.029 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:03.040 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:03.048 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:03.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 50MB beat
+2026-12-28 18:52:05.015 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 18:52:05.550 Df ExpressiveKeyboard[14792:d467] [ek:mark] MARK 52MB emoji 1920 of 3781 sprites
+2026-12-28 18:52:07.632 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB LIFE willDisappear
+2026-12-28 18:52:07.674 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:07.679 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:07.693 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:07.700 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:07.709 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:07.713 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:07.726 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:08.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 49MB beat
+2026-12-28 18:52:08.856 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 49MB controller gone
+2026-12-28 18:52:13.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 49MB beat
+2026-12-28 18:52:14.096 E  ExpressiveKeyboard[14792:d873] [com.apple.BoardServices:XPCErrors] [S:2] Error received: Connection invalidated.
+2026-12-28 18:52:26.390 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 49MB beat
+2026-12-28 18:52:26.443 E  Expressive[14121:cde3] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:52:26.600 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:26.611 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:26.625 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:26.643 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:26.667 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:26.674 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:26.680 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:26.696 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:52:26.731 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 49MB LIFE load
+2026-12-28 18:52:27.046 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 52MB LIFE willAppear
+2026-12-28 18:52:27.255 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 54MB LIFE didAppear
+2026-12-28 18:52:28.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB beat
+2026-12-28 18:52:29.352 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 18:52:33.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB beat
+2026-12-28 18:52:35.092 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB LIFE willDisappear
+2026-12-28 18:52:35.163 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:35.173 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:35.185 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:35.194 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:35.212 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:35.218 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:35.225 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:36.494 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB controller gone
+2026-12-28 18:52:38.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB beat
+2026-12-28 18:52:50.555 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB beat
+2026-12-28 18:52:50.555 E  ExpressiveKeyboard[14792:d46c] [com.apple.BoardServices:XPCErrors] [S:4] Error received: Connection invalidated.
+2026-12-28 18:52:50.620 E  Expressive[14121:e285] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:52:50.718 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:50.731 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:50.739 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:50.757 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:50.775 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:52:50.783 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:50.791 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:50.798 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:50.807 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 51MB LIFE load
+2026-12-28 18:52:51.139 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 54MB LIFE willAppear
+2026-12-28 18:52:51.429 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 56MB LIFE didAppear
+2026-12-28 18:52:53.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 54MB beat
+2026-12-28 18:52:53.500 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 54MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 18:52:57.451 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 55MB LIFE willDisappear
+2026-12-28 18:52:57.507 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:57.518 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:57.529 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:57.545 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:57.557 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:57.574 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:57.578 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:52:58.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB beat
+2026-12-28 18:52:58.789 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB controller gone
+2026-12-28 18:53:11.372 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB beat
+2026-12-28 18:53:11.372 E  ExpressiveKeyboard[14792:d881] [com.apple.BoardServices:XPCErrors] [S:5] Error received: Connection invalidated.
+2026-12-28 18:53:11.423 E  Expressive[14121:e4fb] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:53:11.427 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:11.441 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:11.452 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:11.463 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:11.488 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:11.494 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:11.499 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:13.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 52MB beat
+2026-12-28 18:53:18.389 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 52MB beat
+2026-12-28 18:53:23.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 52MB beat
+2026-12-28 18:53:26.875 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:53:26.879 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:26.895 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:26.900 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 53MB LIFE load
+2026-12-28 18:53:26.907 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:26.928 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:26.986 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:27.011 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:27.022 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:28.389 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 54MB beat
+2026-12-28 18:53:29.193 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:29.203 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:29.215 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:29.250 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:29.272 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:29.280 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:29.289 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:29.527 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 54MB LIFE load
+2026-12-28 18:53:29.757 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 57MB LIFE willAppear
+2026-12-28 18:53:29.897 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 59MB LIFE didAppear
+2026-12-28 18:53:31.976 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 18:53:33.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:53:34.907 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB LIFE willDisappear
+2026-12-28 18:53:34.974 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:34.987 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:35.018 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:35.066 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:35.089 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:35.095 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:35.099 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:36.290 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 56MB controller gone
+2026-12-28 18:53:38.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 56MB beat
+2026-12-28 18:53:41.521 E  ExpressiveKeyboard[14792:ef59] [com.apple.BoardServices:XPCErrors] [S:6] Error received: Connection invalidated.
+2026-12-28 18:53:43.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 56MB beat
+2026-12-28 18:53:48.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 56MB beat
+2026-12-28 18:53:50.682 E  Expressive[14121:ea9b] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:53:50.693 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:50.707 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:50.719 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:50.731 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:50.752 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:50.761 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:50.770 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:50.810 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:53:51.041 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 56MB LIFE load
+2026-12-28 18:53:51.379 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 59MB LIFE willAppear
+2026-12-28 18:53:51.600 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 60MB LIFE didAppear
+2026-12-28 18:53:53.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 59MB beat
+2026-12-28 18:53:53.684 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 59MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 18:53:58.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 59MB beat
+2026-12-28 18:53:58.610 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 59MB LIFE willDisappear
+2026-12-28 18:53:58.672 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:58.685 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:58.696 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:58.715 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:58.736 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:58.752 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:53:58.761 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:00.018 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 57MB controller gone
+2026-12-28 18:54:03.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 57MB beat
+2026-12-28 18:54:14.734 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:14.739 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:14.743 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:14.752 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:14.767 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:14.773 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:14.781 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:17.223 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:17.232 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:17.238 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:17.247 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:17.255 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:17.260 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:17.264 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:38.153 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:54:42.739 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:42.750 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:42.756 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:42.779 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:42.795 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:42.804 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:42.814 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:47.741 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:47.750 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:47.759 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:47.771 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:47.787 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:47.792 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:47.798 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:57.052 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:57.057 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:57.063 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:57.072 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:57.083 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:57.090 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:54:57.098 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:03.192 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:03.201 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:03.207 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:03.217 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:03.226 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:03.231 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:03.236 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:16.622 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:16.633 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:16.644 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:16.664 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:16.675 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:16.680 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:16.685 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:17.075 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:17.084 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:17.092 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:17.104 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:17.116 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:17.121 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:17.125 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:26.666 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:26.677 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:26.685 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:26.704 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:26.721 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:26.727 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:26.731 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:33.128 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:33.131 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:33.135 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:33.141 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:33.149 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:33.153 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:33.156 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:37.421 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 57MB beat
+2026-12-28 18:55:37.422 E  ExpressiveKeyboard[14792:f472] [com.apple.BoardServices:XPCErrors] [S:7] Error received: Connection invalidated.
+2026-12-28 18:55:37.467 E  Expressive[14121:100cd] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:55:38.389 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:55:40.669 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:40.678 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:40.688 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:40.786 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:40.939 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:40.947 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:40.959 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:43.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:55:45.958 E  SpringBoard[7141:fc93] [com.apple.extensionkit:NSExtension] errors encountered while discovering extensions: Error Domain=PlugInKit Code=13 "query cancelled" UserInfo={NSLocalizedDescription=query cancelled}
+2026-12-28 18:55:46.178 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:46.195 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:46.201 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:46.210 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:46.219 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:46.224 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:46.228 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:48.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:55:53.390 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:55:55.917 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:55.926 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:55.934 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:55.949 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:55.961 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:55.979 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:55.985 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:55:58.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:56:01.139 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:01.148 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:01.155 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:01.164 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:01.175 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:01.192 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:01.200 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:03.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:56:04.421 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:56:08.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB beat
+2026-12-28 18:56:09.150 E  SpringBoard[7141:7b5c] [com.apple.SpringBoard:DashBoard] Failed to load complication layout from <PRSPosterConfiguration:0x600000399220 path=<PFServerPosterPath:0x600002677000 com.apple.MercuryPoster:configuration:space.dynamic(96A5BBE0-1476-488F-A401-EB343EE369A0)/PRPosterRoleLockScreen/0-0>>: Error Domain=NSCocoaErrorDomain Code=260 "Impossibile aprire il file “com.apple.posterkit.provider.instance.complicationLayout.plist” perché non c’è un file di quel tipo." UserInfo={NSURL=file:///Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application%20Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provider.instance.complicationLayout.plist, NSFilePath=/Users/runner/Library/Developer/CoreSimulator/Devices/C64CD6DE-06DF-4E9D-9CE0-084F51672E89/data/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.MercuryPoster/configurations/96A5BBE0-1476-488F-A401-EB343EE369A0/versions/0/com.apple.posterkit.provi
+2026-12-28 18:56:13.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 57MB beat
+2026-12-28 18:56:14.798 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB LIFE load
+2026-12-28 18:56:14.852 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 58MB LIFE load
+2026-12-28 18:56:15.188 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 64MB LIFE load
+2026-12-28 18:56:15.237 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 65MB LIFE load
+2026-12-28 18:56:15.574 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 71MB LIFE load
+2026-12-28 18:56:18.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 74MB beat
+2026-12-28 18:56:18.771 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 74MB LIFE load
+2026-12-28 18:56:18.873 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 75MB LIFE load
+2026-12-28 18:56:23.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 70MB beat
+2026-12-28 18:56:24.526 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:24.533 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:24.540 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:24.561 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:24.583 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:24.588 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:24.593 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:24.708 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 70MB LIFE load
+2026-12-28 18:56:25.208 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB LIFE willAppear
+2026-12-28 18:56:25.379 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 75MB LIFE didAppear
+2026-12-28 18:56:27.472 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 74MB height asked 304.0 got 304.0 UIInputView mask 18 tamic true
+2026-12-28 18:56:28.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 74MB beat
+2026-12-28 18:56:31.961 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 74MB LIFE willDisappear
+2026-12-28 18:56:32.012 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:32.018 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:32.025 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:32.035 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:32.044 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:32.048 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:32.063 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:33.351 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 72MB controller gone
+2026-12-28 18:56:33.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 72MB beat
+2026-12-28 18:56:38.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 72MB beat
+2026-12-28 18:56:38.591 E  ExpressiveKeyboard[14792:105ef] [com.apple.BoardServices:XPCErrors] [S:8] Error received: Connection invalidated.
+2026-12-28 18:56:43.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 72MB beat
+2026-12-28 18:56:46.615 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:46.620 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:46.626 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:46.633 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:46.641 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:46.644 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:46.647 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:48.389 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 72MB beat
+2026-12-28 18:56:49.259 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:49.264 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:49.274 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:49.281 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:49.289 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:49.293 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:49.298 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:56:50.450 E  Expressive[14121:104c3] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:56:50.465 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:56:50.479 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 72MB LIFE load
+2026-12-28 18:56:53.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:56:56.903 E  ExpressiveKeyboard[14792:1088b] [com.apple.BoardServices:XPCErrors] [S:9] Error received: Connection invalidated.
+2026-12-28 18:56:58.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:01.809 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:01.816 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:01.821 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:01.836 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:01.861 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:01.866 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:01.871 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:03.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:07.129 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:07.138 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:07.144 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:07.157 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:07.172 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:07.178 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:07.184 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:08.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:12.349 E  SpringBoard[7141:103ef] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x6000039dba80; [xpcservice<com.apple.NanoUniverse.AegirProxyApp.AegirPoster([osservice<com.apple.PosterBoard>:7234])>{vt hash: 245839342}[uuid:AC47E3BE-D070-D00A-AF5B-C7E641FD61A7]{definition:com.apple.NanoUniverse.AegirProxyApp.AegirPoster[extension][client]}:12603] <(null)>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: NO>] timed out with 1 assertions remaining, disconnecting
+2026-12-28 18:57:12.349 E  SpringBoard[7141:103ef] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x600003a056c0; [xpcservice<com.apple.PhotosUIPrivate.PhotosPosterProvider([osservice<com.apple.PosterBoard>:7234])>{vt hash: 88073953}[uuid:20B26BBA-FF82-3F2E-2210-6596C458C602]{definition:com.apple.PhotosUIPrivate.PhotosPosterProvider[extension][client]}:12609] <(null)>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: NO>] timed out with 1 assertions remaining, disconnecting
+2026-12-28 18:57:12.349 E  SpringBoard[7141:103ef] [com.apple.UIKit:KeyboardArbiter] runOperations: -[_UIKeyboardArbiter retrieveClientDebugInformationWithCompletion:] Failed to access <_UIKeyboardArbiterClientHandle: 0x6000039dba80; [xpcservice<com.apple.NanoUniverse.AegirProxyApp.AegirPoster([osservice<com.apple.PosterBoard>:7234])>{vt hash: 245839342}[uuid:AC47E3BE-D070-D00A-AF5B-C7E641FD61A7]{definition:com.apple.NanoUniverse.AegirProxyApp.AegirPoster[extension][client]}:12603] <(null)>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: NO> remote service: Error Domain=NSCocoaErrorDomain Code=4099 "The connection from pid 12603 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process." UserInfo={NSDebugDescription=The connection from pid 12603 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process.}
+2026-12-28 18:57:12.349 E  SpringBoard[7141:103ef] [com.apple.UIKit:KeyboardArbiter] runOperations: -[_UIKeyboardArbiter updateKeyboardStatus:fromHandler:fromFocus:]_block_invoke Failed to access <_UIKeyboardArbiterClientHandle: 0x6000039dba80; [xpcservice<com.apple.NanoUniverse.AegirProxyApp.AegirPoster([osservice<com.apple.PosterBoard>:7234])>{vt hash: 245839342}[uuid:AC47E3BE-D070-D00A-AF5B-C7E641FD61A7]{definition:com.apple.NanoUniverse.AegirProxyApp.AegirPoster[extension][client]}:12603] <(null)>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: NO> remote service: Error Domain=NSCocoaErrorDomain Code=4099 "The connection from pid 12603 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process." UserInfo={NSDebugDescription=The connection from pid 12603 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process.}
+2026-12-28 18:57:12.354 E  SpringBoard[7141:103ef] [com.apple.UIKit:KeyboardArbiter] runOperations: -[_UIKeyboardArbiter retrieveClientDebugInformationWithCompletion:] Failed to access <_UIKeyboardArbiterClientHandle: 0x600003a056c0; [xpcservice<com.apple.PhotosUIPrivate.PhotosPosterProvider([osservice<com.apple.PosterBoard>:7234])>{vt hash: 88073953}[uuid:20B26BBA-FF82-3F2E-2210-6596C458C602]{definition:com.apple.PhotosUIPrivate.PhotosPosterProvider[extension][client]}:12609] <(null)>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: NO> remote service: Error Domain=NSCocoaErrorDomain Code=4099 "The connection from pid 12609 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process." UserInfo={NSDebugDescription=The connection from pid 12609 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process.}
+2026-12-28 18:57:12.355 E  SpringBoard[7141:103ef] [com.apple.UIKit:KeyboardArbiter] runOperations: -[_UIKeyboardArbiter updateKeyboardStatus:fromHandler:fromFocus:]_block_invoke Failed to access <_UIKeyboardArbiterClientHandle: 0x600003a056c0; [xpcservice<com.apple.PhotosUIPrivate.PhotosPosterProvider([osservice<com.apple.PosterBoard>:7234])>{vt hash: 88073953}[uuid:20B26BBA-FF82-3F2E-2210-6596C458C602]{definition:com.apple.PhotosUIPrivate.PhotosPosterProvider[extension][client]}:12609] <(null)>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: NO> remote service: Error Domain=NSCocoaErrorDomain Code=4099 "The connection from pid 12609 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process." UserInfo={NSDebugDescription=The connection from pid 12609 on mach service named com.apple.UIKit.KeyboardManagement.hosted was invalidated from this process.}
+2026-12-28 18:57:13.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:16.366 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:16.372 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:16.379 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:16.391 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:16.413 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:16.420 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:16.426 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:18.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:21.544 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:21.549 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:21.555 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:21.565 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:21.576 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:21.580 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:21.584 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:23.389 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:28.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:33.585 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:38.207 E  Expressive[14121:104c2] [com.apple.PlugInKit:lifecycle] [u D451D9DB-4DE0-40F2-ACC7-F1CA4F2A2B51:m (null)] [com.rengokyojuro55.expressivekb.keyboard(1.0)] RB query for the extension process state failed with error: Error Domain=RBSServiceErrorDomain Code=1 "Client not entitled" UserInfo={RBSEntitlement=com.apple.runningboard.process-state, NSLocalizedFailureReason=Client not entitled, RBSPermanent=false}
+2026-12-28 18:57:38.387 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB beat
+2026-12-28 18:57:38.741 E  ExpressiveKeyboard[14792:0] [com.apple.os_debug_log:] assertion failed: 25G342 23F77: libxpc.dylib + 49925 [5C74D94F-A65C-39D3-823C-1F19B994DB3D]: 0x90
+2026-12-28 18:57:38.763 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 73MB LIFE load
+2026-12-28 18:57:38.912 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 77MB LIFE load
+2026-12-28 18:57:43.388 Df ExpressiveKeyboard[14792:d45e] [ek:mark] MARK 77MB beat
+2026-12-28 18:57:48.937 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:48.938 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:57:48.954 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:48.955 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:57:48.967 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:48.968 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:57:48.988 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:48.989 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:57:48.997 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+2026-12-28 18:57:48.998 E  SpringBoard[7141:7b5c] [com.apple.Accessibility:AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+2026-12-28 18:57:49.008 E  SpringBoard[7141:7b5c] [com.apple.FrontBoard:Common] [(FBSceneManager):com.apple.UIKit.remote-keyboard] updated client settings were not derived from the scene's previous client settings
