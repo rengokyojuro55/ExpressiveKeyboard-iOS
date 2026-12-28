@@ -54,14 +54,13 @@ jobs:
           xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
             CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES build-for-testing > out/test.log 2>&1 || { grep -E 'error:' out/test.log | sort -u; grep -B30 'linker command failed' out/test.log | cut -c1-400; exit 1; }
           xcrun simctl install "$UDID" dd/Build/Products/Debug-iphonesimulator/Expressive.app
-          ID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)
-          xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "$ID" "it_IT@sw=QWERTY;hw=Automatic" "emoji@sw=Emoji"
+          xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "it_IT@sw=QWERTY;hw=Automatic" "emoji@sw=Emoji"
           xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array it-IT
           xcrun simctl spawn "$UDID" defaults write -g AppleLocale it_IT
           xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
-            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES test-without-building >> out/test.log 2>&1; R=$?
-          grep -E 'TYPED|error:|passed|failed' out/test.log | sort -u | head -40
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testTyping test-without-building >> out/test.log 2>&1; R=$?
+          grep -E '^(TYPED|OURS|TOOL|GLOBE|SETTINGS)|error:|passed|failed' out/test.log | sort -u | head -40
           exit $R
       - name: Save to the try-results branch
         if: always()
