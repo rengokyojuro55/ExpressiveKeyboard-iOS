@@ -1,5 +1,5 @@
 import Foundation
-#if canImport(FoundationModels)
+#if canImport(FoundationModels) && !(targetEnvironment(simulator) && arch(x86_64))
 import FoundationModels
 #endif
 
@@ -369,13 +369,13 @@ enum AI {
 /// Apple Intelligence model on the phone (iOS 26 and later).
 enum OnDevice {
     static var available: Bool {
-        #if canImport(FoundationModels)
+        #if canImport(FoundationModels) && !(targetEnvironment(simulator) && arch(x86_64))
         if #available(iOS 26.0, *) { return SystemLanguageModel.default.isAvailable }
         #endif
         return false
     }
     static func ask(_ system: String, _ user: String) async throws -> String {
-        #if canImport(FoundationModels)
+        #if canImport(FoundationModels) && !(targetEnvironment(simulator) && arch(x86_64))
         if #available(iOS 26.0, *) {
             let session = LanguageModelSession(instructions: system)
             return try await session.respond(to: user).content

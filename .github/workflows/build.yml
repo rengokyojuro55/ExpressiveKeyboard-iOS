@@ -29,16 +29,30 @@ jobs:
           codesign -f -s - --entitlements ent.plist "$APP"
           mkdir -p Payload && cp -R "$APP" Payload/ && zip -qry9 out/Expressive.ipa Payload
           ls -la out
+      - name: Save to the build branch
+        if: always()
+        run: |
+          cd out && git init -q -b build && git add -A
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Build ${GITHUB_SHA::7}"
+          for i in 1 2 3 4 5 6; do
+            git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" build && exit 0
+            sleep 15
+          done
+          exit 1
+  try:
+    runs-on: macos-26-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
       - name: Try it on a simulated iPhone
-        continue-on-error: true
         timeout-minutes: 30
         run: |
-          mkdir -p /tmp/shots
+          mkdir -p /tmp/shots out
           UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
           xcrun simctl list devices available | grep "$UDID"
           xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
           xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
-            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES build-for-testing > out/test.log 2>&1 || { grep -E 'error:' out/test.log | sort -u; exit 1; }
+            CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES build-for-testing > out/test.log 2>&1 || { grep -E 'error:' out/test.log | sort -u; grep -B30 'linker command failed' out/test.log | cut -c1-400; exit 1; }
           xcrun simctl install "$UDID" dd/Build/Products/Debug-iphonesimulator/Expressive.app
           ID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)
           xcrun simctl spawn "$UDID" defaults write -g AppleKeyboards -array "$ID" "it_IT@sw=QWERTY;hw=Automatic" "emoji@sw=Emoji"
@@ -49,11 +63,15 @@ jobs:
             CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES test-without-building >> out/test.log 2>&1; R=$?
           grep -E 'TYPED|error:|passed|failed' out/test.log | sort -u | head -40
           exit $R
-      - name: Save the results on the build branch
+      - name: Save to the try-results branch
         if: always()
         run: |
-          mkdir -p out/shots; cp /tmp/shots/*.png out/shots/ 2>/dev/null || true
-          mkdir -p out/crash; cp ~/Library/Logs/DiagnosticReports/Expressive*.ips out/crash/ 2>/dev/null || true
-          cd out && git init -q -b build && git add -A
+          mkdir -p out/shots out/crash; cp /tmp/shots/*.png out/shots/ 2>/dev/null || true
+          cp ~/Library/Logs/DiagnosticReports/*xpressive*.ips out/crash/ 2>/dev/null || true
+          cd out && git init -q -b try-results && git add -A
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Build ${GITHUB_SHA::7}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" build
+          for i in 1 2 3 4 5 6; do
+            git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" try-results && exit 0
+            sleep 15
+          done
+          exit 1
