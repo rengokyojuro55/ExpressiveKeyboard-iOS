@@ -17,12 +17,12 @@ struct Suggestion: Identifiable, Equatable {
 
 final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
     weak var controller: KeyboardViewController?
-    let engine = Engine()
+    let engine = Engine.shared
     let store = SettingsStore.shared
     lazy var scripts = ScriptHost(self)
 
     @Published var theme = Theme.make(SettingsStore.shared.value, systemDark: false)
-    @Published var panel = Panel.keyboard { didSet { if panel != oldValue { controller?.updateLayout() } } }
+    @Published var panel = Panel.keyboard { didSet { if panel != oldValue { controller?.updateLayout(); mark("panel \(panel)") } } }
     @Published var target = InputTarget.field { didSet { if target != oldValue { controller?.updateLayout() } } }
     @Published var toolbarOpen = false
     @Published var suggestions: [Suggestion] = []
@@ -50,6 +50,8 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
     private var rejected = Set<String>()
     private var raw = "", shown = ""            // composer input and what it currently shows
     private var generation = 0
+    private var themeKey: (settings: KBSettings, dark: Bool)?
+    private var hostCheck = false
     private var touches: [Float] = []
     private var touchWord = 0
     private var job: Task<Void, Never>?
@@ -77,9 +79,11 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
     func appear() {
         store.reload()
         AppGroup.defaults.set(fullAccess, forKey: "keyboard.full")   // the app shows whether set-up is complete
-        PluginStore.shared.reload()
+        PluginStore.shared.reloadIfNeeded()
         reloadPlugins()
         loadLanguage()
+        EmojiCatalog.warm()
+        if fullAccess, s.haptics { impact[s.hapticStyle]?.prepare() }
         target = .field
         panel = .keyboard
         toolbarOpen = false
@@ -102,6 +106,7 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
         let active = PluginStore.shared.active(s)
         LayoutBuilder.pluginVariants = active.reduce(into: [:]) { $0.merge($1.variants) { $1 } }
         scripts.load(active)
+        themeKey = nil
         controller?.updateLayout()
     }
 
@@ -115,13 +120,15 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
     }
 
     private func loadLanguage() {
-        guard engine.language != language || !engine.hasDictionary else { return }
-        engine.load(language, glide: s.glide) { [weak self] in self?.refresh() }
+        guard engine.language != language || (!engine.hasDictionary && engine.loading == 0) || (s.glide && !engine.glide) else { return }
+        mark("load \(language.id)")
+        engine.load(language, glide: s.glide) { [weak self] in mark("loaded"); self?.refresh() }
     }
 
     func resolveTheme(dark: Bool) {
-        let t = Theme.make(s, systemDark: dark)
-        if t.settings != theme.settings || t.dark != theme.dark || t.palette != theme.palette { theme = t }
+        if let k = themeKey, k.dark == dark, k.settings == s { return }
+        themeKey = (s, dark)
+        theme = Theme.make(s, systemDark: dark)
     }
 
     // MARK: text access
@@ -244,11 +251,13 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
 
     private func feedback(_ strength: CGFloat, _ kind: KeyKind?) {
         guard fullAccess else { return }
-        if s.haptics { impact[s.hapticStyle]?.impactOccurred(intensity: min(1, 0.6 * strength)) }
+        if s.haptics, let g = impact[s.hapticStyle] { g.impactOccurred(intensity: min(1, 0.6 * strength)); g.prepare() }
         if s.sound, let k = kind { AudioServicesPlaySystemSound(k == .backspace ? 1155 : k == .character ? 1104 : 1156) }
     }
 
     func canvasCommit(_ key: KeyModel, text: String, offset: CGPoint?) {
+        let began = CACurrentMediaTime()
+        defer { mark("key \(key.label) \(Int((CACurrentMediaTime() - began) * 10_000)) x0.1ms") }
         switch key.kind {
         case .shift:
             let quick = Date().timeIntervalSince(lastShiftTap) < 0.35
@@ -496,23 +505,30 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
 
     // MARK: suggestions
 
+    private func setEmpty(_ v: Bool) { if fieldEmpty != v { fieldEmpty = v } }
     func contextChanged() {
-        fieldEmpty = target == .field && proxy?.hasText != true
+        setEmpty(target == .field && proxy?.hasText != true)
         autoShift()
         refresh()
     }
 
     /// The host app moved the cursor or changed the text.
     func hostChangedText() {
+        // iOS reports every letter twice (text and selection): one check per turn is enough
+        guard !hostCheck else { return }
+        hostCheck = true
+        DispatchQueue.main.async { [weak self] in self?.hostCheck = false; self?.readHost() }
+    }
+    private func readHost() {
         if !shown.isEmpty, !before.hasSuffix(shown) { resetComposer() }
-        fieldEmpty = target == .field && proxy?.hasText != true
+        setEmpty(target == .field && proxy?.hasText != true)
         if raw.isEmpty { autoShift(); refresh() }
     }
 
     func refresh() {
-        if target == .field { fieldEmpty = proxy?.hasText != true && before.isEmpty }
+        if target == .field { setEmpty(proxy?.hasText != true && before.isEmpty) }
         guard s.suggestions, !secure, language.composer == "NONE" || language.composer == "TELEX" || language.composer == "HANGUL", target != .emojiSearch, target != .gifSearch else {
-            suggestions = []
+            if !suggestions.isEmpty { suggestions = [] }
             return
         }
         generation += 1
@@ -541,11 +557,11 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
                         if top.count > 1 { out.append(Suggestion(text: top[1])) }
                     }
                 }
-                if emoji, let e = EmojiCatalog.shared.suggestion(w.word.isEmpty ? w.prev : w.word) {
+                if emoji, EmojiCatalog.ready, let e = EmojiCatalog.shared.suggestion(w.word.isEmpty ? w.prev : w.word) {
                     let item = Suggestion(text: e, kind: .emoji)
                     if out.count >= 3 { out[2] = item } else { out.append(item) }
                 }
-                self.suggestions = out
+                if self.suggestions != out { self.suggestions = out }
             }
         }
     }
@@ -606,6 +622,7 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
     func search(_ t: InputTarget) { buffer = ""; panel = .keyboard; target = t; contextChanged() }
 
     func tool(_ id: String) {
+        mark("tool \(id)")
         feedback(0.8, nil)
         switch id {
         case "plugins": open(.plugins)

@@ -5,6 +5,7 @@ final class BackdropView: UIView {
     private let picture = UIImageView()
     private let paint = Paint()
     private var version = -1
+    private var stamp = -1
 
     private final class Paint: UIView {
         var theme: Theme? { didSet { setNeedsDisplay() } }
@@ -45,6 +46,8 @@ final class BackdropView: UIView {
     }
 
     func apply(_ t: Theme) {
+        guard t.stamp != stamp else { return }
+        stamp = t.stamp
         if version != t.settings.bgImage {
             version = t.settings.bgImage
             picture.image = version > 0 ? UIImage(contentsOfFile: AppGroup.file("background.jpg").path) : nil

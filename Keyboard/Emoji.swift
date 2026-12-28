@@ -13,6 +13,12 @@ struct EmojiGroup: Identifiable { let id: String; let icon: String; let items: [
 /// Assets/emoji/emoji.txt: emoji, tones, English name, Russian name, keywords (EmojiCatalog in Emoji.kt).
 final class EmojiCatalog {
     static let shared = EmojiCatalog()
+    /// True once the list is in memory; typing never waits for it.
+    private(set) static var ready = false
+    static func warm() {
+        guard !ready else { return }
+        DispatchQueue.global(qos: .utility).async { _ = shared; DispatchQueue.main.async { ready = true } }
+    }
     private(set) var groups: [EmojiGroup] = []
     private var indices: [String: Int] = [:]
     private var words: [String: String] = [:]
@@ -75,6 +81,7 @@ enum EmojiSprites {
     private static let sheets: NSCache<NSString, UIImage> = { let c = NSCache<NSString, UIImage>(); c.countLimit = 3; return c }()
     private static var have: [String: [UInt8]] = [:]
 
+    static func clear() { sheets.removeAllObjects() }
     static func image(_ e: String, _ style: String) -> UIImage? {
         guard style != "SYSTEM" else { return nil }
         let i = EmojiCatalog.shared.index(e)
@@ -82,7 +89,9 @@ enum EmojiSprites {
         guard i >= 0, let h = have[style], i < h.count, h[i] == 49 else { return nil }
         let key = "\(style)/\(i / 256)" as NSString
         var sheet = sheets.object(forKey: key)
-        if sheet == nil, let img = UIImage(contentsOfFile: AppGroup.asset("emoji/\(key).webp").path) { sheets.setObject(img, forKey: key); sheet = img }
+        if sheet == nil, let file = UIImage(contentsOfFile: AppGroup.asset("emoji/\(key).webp").path) {
+            let img = file.preparingForDisplay() ?? file   // decoded once, not once per emoji
+            sheets.setObject(img, forKey: key); sheet = img }
         let c = i % 256
         return sheet?.cgImage?.cropping(to: CGRect(x: (c % 16) * 64, y: (c / 16) * 64, width: 64, height: 64)).map { UIImage(cgImage: $0) }
     }

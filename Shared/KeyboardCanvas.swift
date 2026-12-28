@@ -137,10 +137,11 @@ final class KeyboardCanvas: UIView {
     private var shift = ShiftState.off
     private var returnGlyph = Glyph.enter
     private var number = false
+    private var stamp = -1
     private let popup = PopupView()
     private let trail = CAShapeLayer()
     private var tracks: [UITouch: Track] = [:]
-    var interactive = true { didSet { isUserInteractionEnabled = interactive } }
+    var interactive = true { didSet { isUserInteractionEnabled = interactive; accessibilityElementsHidden = !interactive } }
 
     private final class Track {
         let cap: KeyCap
@@ -174,6 +175,8 @@ final class KeyboardCanvas: UIView {
 
     func show(_ rows: [KeyRow], theme: Theme, shift: ShiftState, returnGlyph: Glyph, number: Bool = false) {
         let same = rows == self.rows && caps.count == rows.reduce(0) { $0 + $1.keys.count }
+        if same, theme.stamp == stamp, shift == self.shift, returnGlyph == self.returnGlyph, number == self.number { layoutIfNeeded(); return }
+        stamp = theme.stamp
         self.rows = rows
         self.theme = theme
         self.shift = shift
@@ -195,7 +198,9 @@ final class KeyboardCanvas: UIView {
     func setShift(_ s: ShiftState) {
         guard s != shift else { return }
         shift = s
-        for c in caps { text(c); if c.key.kind == .shift { look(c) } }
+        for c in caps {
+            if c.key.kind == .shift { look(c); text(c) } else if c.key.kind == .character { text(c) }
+        }
     }
 
     static func height(_ rows: [KeyRow], _ s: KBSettings, keyHeight: CGFloat) -> CGFloat {

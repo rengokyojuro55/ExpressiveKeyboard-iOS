@@ -18,7 +18,7 @@ jobs:
         run: |
           mkdir -p out
           xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Release \
-            -destination 'generic/platform=iOS' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO build > out/build.log 2>&1 \
+            -destination 'generic/platform=iOS' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO DEPLOYMENT_POSTPROCESSING=YES STRIP_INSTALLED_PRODUCT=YES GCC_OPTIMIZATION_LEVEL=3 build > out/build.log 2>&1 \
             || { grep -E 'error:' out/build.log | sort -u; tail -15 out/build.log; exit 1; }
       - name: Package the .ipa
         run: |
@@ -62,7 +62,7 @@ jobs:
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
             CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES -only-testing:UITests/KeyboardTests/testTyping -collect-test-diagnostics never -retry-tests-on-failure -test-iterations 3 test-without-building >> out/test.log 2>&1; R=$?
           grep -E '^(TYPED|OURS|TOOL|GLOBE|SETTINGS)|error:|passed|failed' out/test.log | sort -u | head -40
-          date; perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 12m --style compact --predicate 'process == "ExpressiveKeyboard" OR (process == "Expressive" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
+          date; perl -e 'alarm 240; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 25m --style compact --predicate 'subsystem == "ek" OR (process == "ExpressiveKeyboard" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
           tail -c 400000 /tmp/kb.log > out/keyboard.log
           exit $R
       - name: Save to the try-results branch

@@ -10,6 +10,7 @@ final class KeyboardViewController: UIInputViewController {
     private var body: UIHostingController<PanelHost>!
     private var height: NSLayoutConstraint?
     private var opened = false
+    private var laidHeight: CGFloat = 0
     /// Colour of the sparks under the finger, when a mod asked for them.
     var sparks: RGBA?
 
@@ -27,6 +28,7 @@ final class KeyboardViewController: UIInputViewController {
         for h in hosts {
             addChild(h)
             h.view.backgroundColor = .clear
+            h.view.autoresizingMask = []   // the frames are ours; a flexible height would tie them to the keyboard's
             view.addSubview(h.view)
             h.didMove(toParent: self)
         }
@@ -35,6 +37,7 @@ final class KeyboardViewController: UIInputViewController {
         let c = view.heightAnchor.constraint(equalToConstant: 300)
         c.priority = UILayoutPriority(999)
         c.isActive = true
+        (view as? UIInputView)?.allowsSelfSizing = true
         height = c
         updateLayout()
     }
@@ -48,6 +51,15 @@ final class KeyboardViewController: UIInputViewController {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         model.insertVoice()
+        #if DEBUG
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
+            guard let v = self?.view else { return }
+            mark("height asked \(self?.height?.constant ?? 0) got \(v.bounds.height) \(type(of: v)) mask \(v.autoresizingMask.rawValue) tamic \(v.translatesAutoresizingMaskIntoConstraints)")
+            for c in v.constraintsAffectingLayout(for: .vertical) { mark("constraint \(c)") }
+            var up = v.superview
+            while let u = up { mark("above \(type(of: u)) \(u.frame)"); up = u.superview }
+        }
+        #endif
     }
     override func viewWillDisappear(_ animated: Bool) {
         super.viewWillDisappear(animated)
@@ -73,6 +85,8 @@ final class KeyboardViewController: UIInputViewController {
     override func didReceiveMemoryWarning() {
         super.didReceiveMemoryWarning()
         URLCache.shared.removeAllCachedResponses()
+        GifCache.clear()
+        EmojiSprites.clear()
     }
 
     // MARK: layout
@@ -128,10 +142,13 @@ final class KeyboardViewController: UIInputViewController {
         let total = gap / 2 + box + head + gap / 2 + keys + gap / 2 + CGFloat(s.bottomPadding)
         height?.constant = total
         let w = view.bounds.width > 0 ? view.bounds.width : UIScreen.main.bounds.width
-        backdrop.frame = CGRect(x: 0, y: 0, width: w, height: max(total, view.bounds.height))
+        // iOS may give more room than asked, for a moment or for good: the keys stay at the bottom, near the thumbs
+        let top = max(0, view.bounds.height - total)
+        laidHeight = view.bounds.height
+        backdrop.frame = CGRect(x: 0, y: top, width: w, height: total)
         backdrop.apply(t)
-        header.view.frame = CGRect(x: 0, y: gap / 2, width: w, height: box + head)
-        let area = CGRect(x: 0, y: gap / 2 + box + head + gap / 2, width: w, height: keys)
+        header.view.frame = CGRect(x: 0, y: top + gap / 2, width: w, height: box + head)
+        let area = CGRect(x: 0, y: top + gap / 2 + box + head + gap / 2, width: w, height: keys)
         let panelOpen = model.target == .field && ![.keyboard, .ai].contains(model.panel)
         canvas.isHidden = panelOpen
         body.view.isHidden = !panelOpen
@@ -144,7 +161,7 @@ final class KeyboardViewController: UIInputViewController {
 
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
-        if abs(canvas.frame.width - view.bounds.width) > 0.5 { updateLayout() }
+        if abs(canvas.frame.width - view.bounds.width) > 0.5 || abs(laidHeight - view.bounds.height) > 0.5 { updateLayout() }
     }
 
     func setOverlay(_ items: [JSONMap]) { overlay.items = items }

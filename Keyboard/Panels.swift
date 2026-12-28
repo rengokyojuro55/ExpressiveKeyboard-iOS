@@ -162,6 +162,7 @@ struct AnimatedGif: UIViewRepresentable {
 }
 
 enum GifCache {
+    static func clear() { cache.removeAllObjects() }
     private static let cache: NSCache<NSString, NSData> = { let c = NSCache<NSString, NSData>(); c.totalCostLimit = 6_000_000; return c }()
     static func data(_ u: String) async throws -> Data {
         if let d = cache.object(forKey: u as NSString) { return d as Data }

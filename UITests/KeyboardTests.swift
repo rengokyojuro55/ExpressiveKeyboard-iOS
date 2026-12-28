@@ -96,19 +96,28 @@ final class KeyboardTests: XCTestCase {
         shot("4-typed")
         XCTAssertTrue("\(field.value ?? "")".lowercased().contains("ciao"), "autocorrect: \(field.value ?? "nil")")
 
-        touch(any(app, ["?123"])); sleep(1); shot("6-symbols")
-        let abc = any(app, ["ABC", "abc"]); if abc.exists { touch(abc); sleep(1) }
-        let e = key("Emoji"); if e.exists { touch(e); sleep(2); shot("5-emoji"); back() }
-        for (n, l) in [("7-plugins", ["Plugin", "Plugins"]), ("8-translate", ["Traduttore", "Translator"]), ("9-ai", ["Scrivi con l'IA", "AI writing"]), ("10-gif", ["GIF"]), ("11-clipboard", ["Appunti", "Clipboard"])] {
+        touch(any(app, ["?123"]))
+        _ = any(app, ["ABC", "abc"]).waitForExistence(timeout: 20)
+        shot("6-symbols")
+        touch(any(app, ["ABC", "abc"]))
+        _ = key("q").waitForExistence(timeout: 20)
+        for (n, l) in [("5-emoji", ["Emoji"]), ("7-plugins", ["Plugin", "Plugins"]), ("8-translate", ["Traduttore", "Translator"]), ("9-ai", ["Scrivi con l'IA", "AI writing"]), ("10-gif", ["GIF"]), ("11-clipboard", ["Appunti", "Clipboard"])] {
             var tool = any(app, l)
-            if !tool.exists { touch(any(app, ["Funzioni", "Tools"])); sleep(1); tool = any(app, l) }
-            print("TOOL \(l[0]) \(tool.exists)")
-            XCTAssertTrue(tool.exists, "no tool \(l[0])")
-            guard tool.exists else { continue }
+            if !tool.exists { touch(any(app, ["Funzioni", "Tools"])); tool = any(app, l); _ = tool.waitForExistence(timeout: 20) }
+            guard tool.exists else { print("TOOL \(l[0]) missing"); XCTFail("no tool \(l[0])"); continue }
             touch(tool)
-            sleep(l[0] == "GIF" ? 8 : 3)
+            let opened = any(app, ["Indietro", "Back"]).waitForExistence(timeout: 40)
+            print("TOOL \(l[0]) opened \(opened)")
+            XCTAssertTrue(opened, "panel \(l[0]) did not open")
+            sleep(l[0] == "GIF" ? 25 : 6)
             shot(n)
+            if l[0] == "Traduttore" {
+                for c in ["c", "a", "s", "a"] { tap(c) }
+                sleep(12)
+                shot("8b-translated")
+            }
             back()
+            _ = any(app, ["Funzioni", "Tools"]).waitForExistence(timeout: 30)
         }
         shot("12-end")
         print("OURS at the end \(ours)")
@@ -116,7 +125,7 @@ final class KeyboardTests: XCTestCase {
     }
     private func back() {
         let b = any(app, ["Indietro", "Back"])
-        if b.exists { touch(b); sleep(1) }
+        if b.exists { touch(b) }
     }
 
     func testPages() throws {

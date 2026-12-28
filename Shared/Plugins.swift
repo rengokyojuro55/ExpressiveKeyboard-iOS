@@ -82,9 +82,20 @@ final class PluginStore: ObservableObject {
     private let folder = AppGroup.file("plugins")
     private static let order = ["builtin.text-tools", "builtin.navigation", "builtin.symbols", "builtin.datetime", "builtin.calculator", "builtin.notes"]
 
+    private var onDisk = ""
     private init() { reload() }
 
+    /// Reads the folder again only when a file in it changed.
+    func reloadIfNeeded() { if signature() != onDisk { reload() } }
+    private func signature() -> String {
+        ((try? FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: [.contentModificationDateKey, .fileSizeKey])) ?? []).map { u -> String in
+            let v = try? u.resourceValues(forKeys: [.contentModificationDateKey, .fileSizeKey])
+            return "\(u.lastPathComponent)|\(v?.contentModificationDate?.timeIntervalSince1970 ?? 0)|\(v?.fileSize ?? 0)"
+        }.sorted().joined(separator: "\n")
+    }
+
     func reload() {
+        onDisk = signature()
         func read(_ dir: URL, _ builtIn: Bool) -> [Plugin] {
             let files = (try? FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil)) ?? []
             return files.filter { ["json", "js"].contains($0.pathExtension) }.sorted { $0.lastPathComponent < $1.lastPathComponent }

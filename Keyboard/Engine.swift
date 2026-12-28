@@ -3,10 +3,14 @@ import Foundation
 
 /// Swift face of Core/EKCore.h. Slow work runs on its own queue; results of stale requests are dropped by the caller.
 final class Engine {
+    /// iOS makes a new controller for every app but often keeps the process: one engine avoids loading the dictionary again.
+    static let shared = Engine()
     private let core = ek_new()
     let queue = DispatchQueue(label: "engine", qos: .userInitiated)
     private(set) var language: Language?
     private(set) var hasDictionary = false
+    private(set) var loading = 0
+    private(set) var glide = false
     private var swipeModel = ""
     private let bufferSize = 8192
 
@@ -21,6 +25,8 @@ final class Engine {
     func load(_ l: Language, glide: Bool, done: @escaping () -> Void) {
         language = l
         hasDictionary = false
+        loading += 1
+        self.glide = glide
         queue.async { [self] in
             func path(_ suffix: String) -> String {
                 guard let d = l.dict else { return "" }
@@ -49,6 +55,7 @@ final class Engine {
                 if model != swipeModel, ek_load_swipe(core, AppGroup.asset(model).path) == 1 { swipeModel = model }
             }
             DispatchQueue.main.async { [self] in
+                loading -= 1
                 if language == l { hasDictionary = n > 500 }
                 done()
             }

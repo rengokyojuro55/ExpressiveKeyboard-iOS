@@ -1,4 +1,5 @@
 import Foundation
+import os
 import Security
 import UIKit
 
@@ -110,3 +111,14 @@ enum L10n {
 }
 
 func T(_ it: String, _ en: String) -> String { L10n.italian ? it : en }
+
+/// Notes for the simulated test run: what happened and how much memory the process uses. Empty in the released app.
+func mark(_ text: @autoclosure () -> String) {
+    #if DEBUG
+    var info = task_vm_info_data_t()
+    var n = mach_msg_type_number_t(MemoryLayout<task_vm_info_data_t>.size / MemoryLayout<natural_t>.size)
+    let ok = withUnsafeMutablePointer(to: &info) { p in p.withMemoryRebound(to: integer_t.self, capacity: Int(n)) { task_info(mach_task_self_, task_flavor_t(TASK_VM_INFO), $0, &n) } }
+    let line = "MARK \(ok == KERN_SUCCESS ? Int(info.phys_footprint >> 20) : -1)MB \(text())"
+    Logger(subsystem: "ek", category: "mark").notice("\(line, privacy: .public)")
+    #endif
+}

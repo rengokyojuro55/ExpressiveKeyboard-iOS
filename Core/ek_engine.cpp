@@ -296,7 +296,7 @@ int ek_load_dict(EKEngine *e, const char *words, const char *bigrams, const char
 }
 void ek_set_user_words(EKEngine *e, const char *tsv) {
     std::lock_guard<std::mutex> g(e->m);
-    e->user.clear(); e->trie.reset();
+    e->user.clear();   // the swipe tree holds dictionary words only and stays valid
     std::string_view s(tsv ? tsv : "");
     while (!s.empty()) {
         size_t n = s.find('\n'); auto l = s.substr(0, n); size_t t = l.find('\t');

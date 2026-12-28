@@ -57,7 +57,17 @@ enum Fonts {
         }
     }()
 
+    private static var made: [String: UIFont] = [:]
     static func font(_ id: String, size: CGFloat, weight: Int, italic: Bool = false) -> UIFont {
+        let key = "\(id)|\(size)|\(weight)|\(italic)"
+        if let f = made[key] { return f }
+        let f = build(id, size: size, weight: weight, italic: italic)
+        if made.count > 200 { made.removeAll() }
+        made[key] = f
+        return f
+    }
+
+    private static func build(_ id: String, size: CGFloat, weight: Int, italic: Bool) -> UIFont {
         _ = register
         let w = uiWeight(weight)
         let system = UIFont.systemFont(ofSize: size, weight: w)

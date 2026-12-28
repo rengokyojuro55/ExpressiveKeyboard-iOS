@@ -9,14 +9,18 @@ struct Theme {
     let palette: Palette
     let skin: Skin?
     let font: String
+    /// Changes with every new theme, so views can tell whether they must draw again.
+    let stamp: Int
+    private static var made = 0
 
     static func make(_ s: KBSettings, systemDark: Bool) -> Theme {
         let dark = s.themeMode == "SYSTEM" ? systemDark : s.themeMode != "LIGHT"
         let scheme = Scheme.make(seed: RGBA(hex: s.seed) ?? RGBA(0xFF6750A4), dark: dark, amoled: s.themeMode == "AMOLED")
         let skin = s.skin.isEmpty ? nil : PluginStore.shared.byId(s.skin)?.skin.map { Skin($0, dark: dark, options: s.skinOptions[s.skin] ?? [:]) }
         let colors = (skin?.colors ?? ColorOverrides()).over(s.colors)
+        made += 1
         return Theme(settings: s, dark: dark, scheme: scheme, palette: Palette.make(scheme, colors, opacity: CGFloat(s.keyOpacity)), skin: skin,
-                     font: skin?.font.map(Theme.skinFont) ?? s.font)
+                     font: skin?.font.map(Theme.skinFont) ?? s.font, stamp: made)
     }
 
     private static func skinFont(_ f: String) -> String {
