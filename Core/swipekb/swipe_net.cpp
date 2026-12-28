@@ -205,7 +205,7 @@ bool SwipeNet::buildInput(const std::vector<SwipePoint> &trace, const SwipeLayou
 }
 
 // WHY target_clones: one binary runs the AVX2/FMA version on CPUs that have it and the baseline elsewhere (portable).
-#if defined(__GNUC__) && defined(__x86_64__)
+#if defined(__GNUC__) && defined(__x86_64__) && !defined(__APPLE__)
 __attribute__((target_clones("avx2,fma", "default")))
 #endif
 bool SwipeNet::forward(const SwipeInput &in, std::vector<float> &logProbs) const {

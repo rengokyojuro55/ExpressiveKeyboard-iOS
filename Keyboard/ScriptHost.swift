@@ -192,7 +192,7 @@ final class ScriptHost: ObservableObject {
         let m = Mod(p, c)
         c.name = p.id
         c.exceptionHandler = { [weak self] _, e in self?.log(p.id, "✕ " + (e?.toString() ?? "")) }
-        weak var mod = m
+        weak var mod: Mod? = m
         weak var host = self
         // blocks are passed as objects: JavaScriptCore turns them into functions
         func add(_ name: String, _ f: AnyObject, to o: JSValue? = nil) { (o ?? kb).setObject(f, forKeyedSubscript: name as NSString) }
