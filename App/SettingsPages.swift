@@ -37,6 +37,7 @@ struct LookView: View {
             PreviewCard()
             Card(title: T("Tema", "Theme")) {
                 Pick(title: T("Modalità", "Mode"), value: $store.value.themeMode, options: [("SYSTEM", T("Come il telefono", "Follow the phone")), ("LIGHT", T("Chiaro", "Light")), ("DARK", T("Scuro", "Dark")), ("AMOLED", T("Nero", "Black"))])
+                Toggle(T("Sfondo unito alla barra di iOS", "Blend with the iOS bar below"), isOn: $store.value.seamless)
                 options(t)
             }
             Card(title: T("Colore principale", "Main colour")) {
@@ -122,6 +123,7 @@ struct LookView: View {
         format.scale = 1
         let small = UIGraphicsImageRenderer(size: size, format: format).image { _ in img.draw(in: CGRect(origin: .zero, size: size)) }
         guard let jpg = small.jpegData(compressionQuality: 0.85), (try? jpg.write(to: AppGroup.file("background.jpg"), options: .atomic)) != nil else { return }
+        Relay.pushFiles()   // the picture must be there before the setting that shows it
         await MainActor.run { store.value.bgImage += 1 }
     }
 }
@@ -251,7 +253,7 @@ struct TypingView: View {
                 Toggle(T("Correzione automatica", "Autocorrect"), isOn: $store.value.autoCorrect)
                 if store.value.autoCorrect { Pick(title: T("Quanto corregge", "Strength"), value: $store.value.correctionStrength, options: [("SAFE", T("Prudente", "Careful")), ("NORMAL", T("Normale", "Normal"))]) }
                 Toggle(T("Impara le mie parole", "Learn my words"), isOn: $store.value.learnWords)
-                Button(T("Cancella le parole imparate", "Erase learned words"), role: .destructive) { try? FileManager.default.removeItem(at: AppGroup.file("learned.json")); AppGroup.postChange() }
+                Button(T("Cancella le parole imparate", "Erase learned words"), role: .destructive) { try? FileManager.default.removeItem(at: AppGroup.file("learned.json")); Relay.put("learned.reset", Data()) }
             }
             Card(title: T("Gesti", "Gestures")) {
                 Toggle(T("Scrivi scorrendo il dito", "Glide typing"), isOn: $store.value.glide)

@@ -6,6 +6,9 @@ final class BackdropView: UIView {
     private let paint = Paint()
     private var version = -1
     private var stamp = -1
+    /// Set by the keyboard: iOS paints its own material behind it and in the strip below, so a colour of ours ends in a hard line.
+    var blends = false
+    private let fade = CAGradientLayer()
 
     private final class Paint: UIView {
         var theme: Theme? { didSet { setNeedsDisplay() } }
@@ -43,6 +46,11 @@ final class BackdropView: UIView {
         super.layoutSubviews()
         picture.frame = bounds
         paint.frame = bounds
+        CATransaction.begin()
+        CATransaction.setDisableActions(true)
+        fade.frame = bounds
+        fade.locations = [0, NSNumber(value: Double(max(0, 1 - 64 / max(bounds.height, 1)))), 1]
+        CATransaction.commit()
     }
 
     func apply(_ t: Theme) {
@@ -54,5 +62,14 @@ final class BackdropView: UIView {
         }
         picture.isHidden = picture.image == nil
         paint.theme = t
+        let blend = blends && t.settings.seamless
+        // plain and glass themes let the material of iOS through; the others keep their background and fade out at the bottom
+        let sameMode = t.dark == (traitCollection.userInterfaceStyle == .dark) && t.settings.themeMode != "AMOLED"
+        let plain = sameMode && t.settings.bgImage == 0 && (t.translucent || (t.settings.colors.background.isEmpty && t.skin?.background == nil))
+        paint.isHidden = blend && plain
+        // iOS does not deliver touches on fully transparent areas
+        backgroundColor = blend ? UIColor(white: t.dark ? 0 : 1, alpha: 0.02) : .clear
+        fade.colors = [UIColor.black.cgColor, UIColor.black.cgColor, UIColor.black.withAlphaComponent(0.02).cgColor]
+        layer.mask = blend && !plain ? fade : nil
     }
 }

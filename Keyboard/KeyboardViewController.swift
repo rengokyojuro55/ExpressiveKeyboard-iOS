@@ -27,6 +27,7 @@ final class KeyboardViewController: UIInputViewController {
                                      stage.topAnchor.constraint(equalTo: view.topAnchor), stage.bottomAnchor.constraint(equalTo: view.bottomAnchor)])
         canvas.popupLayer = stage
         canvas.onTouch = { [weak self] p in self?.spark(p) }
+        backdrop.blends = true
         stage.addSubview(backdrop)
         header = UIHostingController(rootView: HeaderView(model: model))
         body = UIHostingController(rootView: PanelHost(model: model))

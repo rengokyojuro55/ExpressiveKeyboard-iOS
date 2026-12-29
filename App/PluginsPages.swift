@@ -147,6 +147,17 @@ struct AboutView: View {
             Card(title: T("Privacy", "Privacy")) {
                 Text(T("Quello che scrivi resta sul telefono. Esce solo quando usi tu il traduttore (Google, MyMemory), l'IA (il servizio scelto o LanguageTool) o cerchi una GIF, o se attivi un plugin con permesso Internet.", "What you type stays on the phone. It leaves only when you use the translator (Google, MyMemory), the AI (the service you chose, or LanguageTool) or search for a GIF, or if you turn on a plugin with internet permission.")).font(.subheadline)
             }
+            Card(title: T("Collegamento con la tastiera", "Link with the keyboard")) {
+                let h = Relay.hello
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(T("Cartella condivisa: ", "Shared folder: ") + (AppGroup.linked ? AppGroup.id : T("no, uso il portachiavi", "no, using the keychain")))
+                    if let h = h {
+                        Text(T("Ultima risposta della tastiera: ", "Last answer from the keyboard: ") + h.time.formatted(date: .abbreviated, time: .shortened))
+                        Text(T("Cartella vista dalla tastiera: ", "Folder seen by the keyboard: ") + (h.value.group.isEmpty ? "no" : h.value.group))
+                        Text(T("Accesso completo: ", "Full Access: ") + (h.value.full ? T("sì", "yes") : "no"))
+                    } else { Text(T("La tastiera non ha ancora risposto: aprila una volta in un campo di testo.", "The keyboard has not answered yet: open it once in a text field.")) }
+                }.font(.footnote)
+            }
             Card(title: T("Licenze", "Licences")) { ForEach(credits, id: \.0) { c in VStack(alignment: .leading) { Text(c.0).font(.subheadline.bold()); Text(c.1).font(.caption).foregroundColor(.secondary) } } }
         }
     }

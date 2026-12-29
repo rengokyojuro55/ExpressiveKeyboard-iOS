@@ -80,6 +80,46 @@ final class KeyboardTests: XCTestCase {
         }
     }
 
+    /// Changes the design in the app with the keyboard open: the keyboard must follow, in dark and light.
+    func testLook() throws {
+        XCUIDevice.shared.appearance = .dark
+        enableKeyboard()
+        app.launch()
+        sleep(4)
+        let field = app.textFields.firstMatch.exists ? app.textFields.firstMatch : app.textViews.firstMatch
+        field.tap()
+        sleep(5)
+        for turn in 0..<8 where !ours {
+            let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
+            guard globe.waitForExistence(timeout: 10) else { print("GLOBE not found"); continue }
+            touch(globe)
+            print("OURS turn \(turn) \(any(app, ["?123"]).waitForExistence(timeout: 15))")
+        }
+        XCTAssertTrue(ours, "the Expressive keyboard is not on screen")
+        shot("look-1-dark")
+        func pick(_ title: String, left: Bool = true) {
+            let card = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", title)).firstMatch
+            for _ in 0..<6 {
+                if card.exists, card.frame.midX > 30, card.frame.midX < app.frame.width - 30 { break }
+                let y = app.staticTexts["Stile"].exists ? app.staticTexts["Stile"].frame.maxY + 40 : app.frame.height * 0.5
+                let a = app.coordinate(withNormalizedOffset: .zero)
+                let from = a.withOffset(CGVector(dx: left ? 300 : 80, dy: y)), to = a.withOffset(CGVector(dx: left ? 100 : 280, dy: y))
+                from.press(forDuration: 0.05, thenDragTo: to)
+                sleep(2)
+            }
+            print("LOOK \(title) \(card.exists) \(card.exists ? card.frame : .zero)")
+            if card.exists { card.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.15)).tap() }
+            sleep(8)
+        }
+        pick("Liquid Glass"); shot("look-2-glass-dark")
+        pick("Neon"); shot("look-3-neon-dark")
+        XCUIDevice.shared.appearance = .light
+        sleep(8)
+        shot("look-4-neon-light")
+        pick("Expressive", left: false); shot("look-5-light")
+        pick("Liquid Glass"); shot("look-6-glass-light")
+    }
+
     func testTyping() throws {
         continueAfterFailure = true
         enableKeyboard()

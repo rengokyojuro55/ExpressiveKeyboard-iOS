@@ -140,6 +140,13 @@ final class Engine {
         }
     }
 
+    func forgetAll() {
+        queue.async { [self] in
+            learned = [:]
+            flush()
+        }
+    }
+
     private func flush() {
         dirty = 0
         if let id = language?.base { sendUser(id) }

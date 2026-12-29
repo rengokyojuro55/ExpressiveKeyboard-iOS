@@ -5,20 +5,40 @@ import UIKit
 
 /// Places shared by the app and the keyboard. The group id comes from Config/Project.xcconfig through Info.plist.
 enum AppGroup {
-    /// Tools that re-sign the app with a free Apple ID (AltStore) rename the group and list the new name here.
-    static let id: String = (Bundle.main.object(forInfoDictionaryKey: "ALTAppGroups") as? [String])?.first
-        ?? Bundle.main.object(forInfoDictionaryKey: "EKAppGroup") as? String ?? ""
-    static let defaults: UserDefaults = UserDefaults(suiteName: id) ?? .standard
+    /// The test run turns this off to check the way without a group.
+    static let allowed = true
 
-    /// Shared folder; without Full Access the keyboard falls back to its own private folder.
-    static let folder: URL = {
-        let fm = FileManager.default
-        if let shared = fm.containerURL(forSecurityApplicationGroupIdentifier: id) {
-            let probe = shared.appendingPathComponent(".probe")
-            if (try? Data([1]).write(to: probe)) != nil { return shared }
+    /// Tools that re-sign the app rename the group: the new name is in Info.plist (AltStore) or in the signing profile.
+    private static let shared: (id: String, folder: URL)? = {
+        guard allowed else { return nil }
+        let info = Bundle.main.object(forInfoDictionaryKey: "ALTAppGroups") as? [String] ?? []
+        let own = Bundle.main.object(forInfoDictionaryKey: "EKAppGroup") as? String ?? ""
+        let signed = profileGroups()
+        let mine = signed.filter { $0.contains("expressivekb") }
+        for id in info + [own] + mine.sorted() + signed.sorted() where !id.isEmpty {
+            guard let url = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: id) else { continue }
+            if (try? Data([1]).write(to: url.appendingPathComponent(".probe"))) != nil { return (id, url) }
         }
-        return fm.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        return nil
     }()
+
+    private static func profileGroups() -> [String] {
+        let here = Bundle.main.bundleURL
+        for dir in [here, here.deletingLastPathComponent().deletingLastPathComponent()] {
+            guard let d = try? Data(contentsOf: dir.appendingPathComponent("embedded.mobileprovision")),
+                  let a = d.range(of: Data("<?xml".utf8)), let b = d.range(of: Data("</plist>".utf8), in: a.lowerBound..<d.endIndex),
+                  let map = try? PropertyListSerialization.propertyList(from: d.subdata(in: a.lowerBound..<b.upperBound), format: nil) as? [String: Any],
+                  let rights = map["Entitlements"] as? [String: Any] else { continue }
+            return rights["com.apple.security.application-groups"] as? [String] ?? []
+        }
+        return []
+    }
+
+    /// True when this half of the app can use the shared folder (the keyboard also needs Full Access).
+    static var linked: Bool { shared != nil }
+    static let id: String = shared?.id ?? ""
+    static let defaults: UserDefaults = shared.flatMap { UserDefaults(suiteName: $0.id) } ?? .standard
+    static let folder: URL = shared?.folder ?? FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
 
     static func file(_ name: String) -> URL { folder.appendingPathComponent(name) }
 
@@ -59,37 +79,20 @@ extension Notification.Name {
     static let ekSettingsChanged = Notification.Name("ekSettingsChanged")
 }
 
-/// API keys stay in the Keychain, shared through the app group.
+/// API keys stay in the Keychain.
 enum Secrets {
-    private static func query(_ name: String) -> [String: Any] {
-        var q: [String: Any] = [
-            kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: "ExpressiveKeyboard",
-            kSecAttrAccount as String: name
-        ]
-        #if !targetEnvironment(simulator)
-        if !AppGroup.id.isEmpty { q[kSecAttrAccessGroup as String] = AppGroup.id }
-        #endif
-        return q
-    }
-
     static func get(_ name: String) -> String {
-        var q = query(name)
-        q[kSecReturnData as String] = true
-        q[kSecMatchLimit as String] = kSecMatchLimitOne
+        if let b = Relay.get("key." + name, secret: true) { return String(data: b.data, encoding: .utf8) ?? "" }
+        // keys saved by the first version
         var out: AnyObject?
+        let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "ExpressiveKeyboard", kSecAttrAccount as String: name,
+                                kSecReturnData as String: true, kSecMatchLimit as String: kSecMatchLimitOne]
         guard SecItemCopyMatching(q as CFDictionary, &out) == errSecSuccess, let data = out as? Data else { return "" }
         return String(data: data, encoding: .utf8) ?? ""
     }
 
     static func set(_ name: String, _ value: String) {
-        let q = query(name)
-        SecItemDelete(q as CFDictionary)
-        guard !value.isEmpty else { return }
-        var add = q
-        add[kSecValueData as String] = Data(value.utf8)
-        add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
-        SecItemAdd(add as CFDictionary, nil)
+        if value != get(name) { Relay.put("key." + name, Data(value.utf8), secret: true) }
     }
 }
 

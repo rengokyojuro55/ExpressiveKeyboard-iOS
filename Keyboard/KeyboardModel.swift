@@ -80,7 +80,12 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
 
     func appear() {
         store.reload()
-        AppGroup.defaults.set(fullAccess, forKey: "keyboard.full")   // the app shows whether set-up is complete
+        Relay.sayHello(full: fullAccess)   // the app shows whether set-up is complete
+        mark("linked \(AppGroup.linked) keychain groups \(Relay.groups.count) design \(s.design)")
+        if let r = Relay.get("learned.reset"), r.time > AppGroup.defaults.double(forKey: "learned.done") {
+            AppGroup.defaults.set(r.time, forKey: "learned.done")
+            engine.forgetAll()
+        }
         PluginStore.shared.reloadIfNeeded()
         reloadPlugins()
         loadLanguage()
@@ -800,10 +805,9 @@ final class KeyboardModel: ObservableObject, KeyboardCanvasHost {
     // MARK: voice (recorded by the app, because iOS keyboards cannot use the microphone)
 
     func insertVoice() {
-        let d = AppGroup.defaults
-        guard let t = d.string(forKey: "voice.text"), !t.isEmpty else { return }
-        let age = Date().timeIntervalSince1970 - d.double(forKey: "voice.time")
-        d.removeObject(forKey: "voice.text")
+        guard let box = Relay.get("voice"), let t = String(data: box.data, encoding: .utf8), !t.isEmpty else { return }
+        let age = Date().timeIntervalSince1970 - box.time
+        Relay.put("voice", Data())
         guard age < 600, !secure else { return }
         let b = before
         insert((b.isEmpty || b.last?.isWhitespace == true ? "" : " ") + t)

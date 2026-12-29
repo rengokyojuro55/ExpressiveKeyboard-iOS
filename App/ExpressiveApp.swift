@@ -134,7 +134,7 @@ enum Status {
         guard let id = Bundle.main.bundleIdentifier, let list = UserDefaults.standard.object(forKey: "AppleKeyboards") as? [String] else { return false }
         return list.contains { $0.hasPrefix(id) }
     }
-    static var fullAccess: Bool { AppGroup.defaults.bool(forKey: "keyboard.full") }
+    static var fullAccess: Bool { Relay.hello?.value.full ?? false }
 }
 
 struct HomeView: View {
@@ -170,7 +170,7 @@ struct HomeView: View {
             }
         }
         .tint(p.primary.color)
-        .onChange(of: phase) { _ in enabled = Status.enabled; full = Status.fullAccess; store.reload() }
+        .onChange(of: phase) { now in enabled = Status.enabled; full = Status.fullAccess; store.reload(); if now == .active { Relay.pushFiles() } }
     }
 
     private func setup(_ p: Scheme) -> some View {

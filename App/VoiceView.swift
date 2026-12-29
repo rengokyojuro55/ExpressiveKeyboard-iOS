@@ -113,8 +113,7 @@ struct VoiceView: View {
             if store.value.voiceCleanup, !out.isEmpty, AI.hasModel(store.value), let clean = try? await AI.run(.dictation, text: out, settings: store.value, language: String(locale.prefix(2))).0 { out = clean; d.text = clean }
             busy = false
             guard !out.isEmpty else { return }
-            AppGroup.defaults.set(out, forKey: "voice.text")
-            AppGroup.defaults.set(Date().timeIntervalSince1970, forKey: "voice.time")
+            Relay.put("voice", Data(out.utf8))
             done = true
         }
     }

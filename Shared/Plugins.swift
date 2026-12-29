@@ -122,6 +122,7 @@ final class PluginStore: ObservableObject {
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         try data.write(to: file(p), options: .atomic)
         reload()
+        Relay.pushFiles()
         AppGroup.postChange()
         return p
     }
@@ -129,6 +130,7 @@ final class PluginStore: ObservableObject {
     func remove(_ p: Plugin) {
         for ext in ["js", "json"] { try? FileManager.default.removeItem(at: folder.appendingPathComponent(safe(p.id) + "." + ext)) }
         reload()
+        Relay.pushFiles()
         AppGroup.postChange()
     }
 

@@ -26,6 +26,7 @@ struct KBSettings: Codable, Equatable {
     var keyOpacity = 1.0
     var keyBorders = false
     var keyPlates = true
+    var seamless = true                 // no colour of our own above the strip iOS draws below
     var bgImage = 0                     // version of the picture, 0 = none
     var bgDim = 0.35
     var popupPreview = true
@@ -137,7 +138,7 @@ struct KBSettings: Codable, Equatable {
 /// The one live copy of the settings in each process.
 final class SettingsStore: ObservableObject {
     static let shared = SettingsStore()
-    private let key = "settings.v1"
+    private var seen = 0.0              // time of the copy we hold
 
     @Published var value: KBSettings {
         didSet { if value != oldValue && !loading { save() } }
@@ -146,13 +147,21 @@ final class SettingsStore: ObservableObject {
     private var token: NSObjectProtocol?
 
     private init() {
-        value = AppGroup.defaults.data(forKey: "settings.v1").flatMap(KBSettings.read) ?? KBSettings()
+        Relay.pullFiles()
+        let box = Relay.get("settings"), first = AppGroup.defaults.data(forKey: "settings.v1")   // the second is from the first version
+        value = (box?.data ?? first).flatMap(KBSettings.read) ?? KBSettings()
+        seen = box?.time ?? 0
+        if box == nil, !Relay.isKeyboard, let d = first { seen = Relay.putSoon("settings", d) }
         AppGroup.observeChanges()
         token = NotificationCenter.default.addObserver(forName: .ekSettingsChanged, object: nil, queue: .main) { [weak self] _ in self?.reload() }
     }
 
     func reload() {
-        guard let data = AppGroup.defaults.data(forKey: key), let fresh = KBSettings.read(data), fresh != value else { return }
+        Relay.pullFiles()
+        guard let box = Relay.get("settings"), box.time > seen else { return }
+        seen = box.time
+        guard let fresh = KBSettings.read(box.data), fresh != value else { return }
+        mark("settings arrived \(fresh.design)")
         loading = true
         value = fresh
         loading = false
@@ -160,8 +169,7 @@ final class SettingsStore: ObservableObject {
 
     private func save() {
         guard let data = try? JSONEncoder().encode(value) else { return }
-        AppGroup.defaults.set(data, forKey: key)
-        AppGroup.postChange()
+        seen = Relay.putSoon("settings", data)
     }
 
     func edit(_ change: (inout KBSettings) -> Void) {
