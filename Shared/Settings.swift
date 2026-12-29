@@ -34,6 +34,9 @@ struct KBSettings: Codable, Equatable {
     var glideTrail = true
     var pressAnimation = true
     var openAnimation = "NONE"          // NONE, SPRING, DOMINO, RIPPLE, CASCADE
+    var panelAnimations = true
+    var animPanel = "WAVE"              // WAVE, WAVE_SCALE, CENTER, SPLIT, FOLD, FADE, NONE
+    var panelAnimSpeed = 1.0
     // size
     var keyHeight = 54.0
     var headerHeight = 48.0

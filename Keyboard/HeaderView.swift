@@ -6,22 +6,38 @@ struct CookieButton<Icon: View>: View {
     let size: CGFloat
     let action: () -> Void
     @ViewBuilder let icon: () -> Icon
-    var body: some View { Button(action: action) { CookieFace(theme: theme, size: size, icon: icon) }.buttonStyle(SpringPress()) }
+    var body: some View { Button(action: action) { icon() }.buttonStyle(CookieStyle(theme: theme, size: size)) }
 }
 
+struct CookieStyle: ButtonStyle {
+    let theme: Theme
+    let size: CGFloat
+    func makeBody(configuration c: Configuration) -> some View { CookieFace(theme: theme, size: size, down: c.isPressed) { c.label } }
+}
+
+/// Shrinks and turns under the finger; a quick tap is held long enough to be seen.
 struct CookieFace<Icon: View>: View {
     let theme: Theme
     let size: CGFloat
+    var down = false
     @ViewBuilder let icon: () -> Icon
+    @State private var held = false
     var body: some View {
         ZStack {
             if let st = theme.skin?.buttons { PlateView(style: st, base: theme.palette.function, dark: theme.dark, radius: size / 2) }
-            else { ExpressiveShape(id: theme.accentShape).fill(theme.palette.accent.color) }
+            else {
+                ExpressiveShape(id: theme.accentShape).fill(theme.palette.accent.color)
+                    .rotationEffect(.degrees(held ? 25 : 0)).animation(Motion.spring(300, 0.6), value: held)
+            }
             icon()
         }
         .frame(width: size, height: size)
         .foregroundColor((theme.skin?.buttons.map { $0.text ?? theme.palette.onFunction } ?? theme.palette.onAccent).color)
         .contentShape(Rectangle())
+        .scaleEffect(held ? 0.86 : 1).animation(Motion.spring(600, 0.45), value: held)
+        .onChange(of: down) { d in
+            if d { held = true } else { DispatchQueue.main.asyncAfter(deadline: .now() + 0.09 * Motion.slow) { held = false } }
+        }
     }
 }
 
@@ -67,12 +83,14 @@ struct HeaderView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            box
+            ZStack { box.id(boxKind).transition(.boxIn(s)) }.animation(.default, value: boxKind)
             if s.showHeader { bar.frame(maxHeight: .infinity) } else { Spacer(minLength: 0) }
         }
         .padding(.horizontal, CGFloat(s.sidePadding) + 2)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
     }
+
+    private var boxKind: String { model.target != .field ? "\(model.target)" : model.panel == .ai ? "ai" : "" }
 
     @ViewBuilder private var box: some View {
         switch model.target {
@@ -99,7 +117,7 @@ struct HeaderView: View {
                 else { GridGlyph().frame(width: 21, height: 21) }
             }
             .accessibilityLabel(model.panel == .keyboard ? T("Funzioni", "Tools") : T("Indietro", "Back"))
-            middle.frame(maxWidth: .infinity)
+            ZStack { middle.id(mode).transition(.headerSwap(s)) }.animation(.default, value: mode).frame(maxWidth: .infinity)
             if s.showMic { mic(size) }
         }
     }
@@ -107,15 +125,24 @@ struct HeaderView: View {
     /// The app records and transcribes: a keyboard cannot use the microphone on iOS.
     @ViewBuilder private func mic(_ size: CGFloat) -> some View {
         if let url = URL(string: "expressivekb://voice?lang=\(model.language.locale)") {
-            Link(destination: url) { CookieFace(theme: t, size: size) { Image(systemName: "mic.fill").font(.system(size: 18, weight: .bold)) } }
-                .buttonStyle(SpringPress())
+            Link(destination: url) { Image(systemName: "mic.fill").font(.system(size: 18, weight: .bold)) }
+                .buttonStyle(CookieStyle(theme: t, size: size))
                 .accessibilityLabel(T("Dettatura", "Voice typing"))
         }
     }
 
     private func leftTap() {
         model.canvasTick()
-        if model.panel != .keyboard || model.target != .field { model.closeBox() } else { withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { model.toolbarOpen.toggle() } }
+        if model.panel != .keyboard || model.target != .field { model.closeBox() } else { model.toolbarOpen.toggle() }
+    }
+
+    /// What the middle of the header shows; the same order as `middle`.
+    private var mode: String {
+        if model.status != nil { return "status" }
+        if model.busyTask != nil { return "busy" }
+        if !model.candidates.isEmpty { return "candidates" }
+        if model.offer != nil, model.target == .field, model.panel == .keyboard, !model.toolbarOpen { return "offer" }
+        return showTools && model.target == .field ? "tools" : "suggestions"
     }
 
     @ViewBuilder private var middle: some View {
@@ -153,6 +180,7 @@ struct GridGlyph: View {
 
 struct SuggestionStrip: View {
     @ObservedObject var model: KeyboardModel
+    @State private var down = -1
     var body: some View {
         let t = model.theme, chips = t.skin?.chips, plain = chips?.material == "none"
         HStack(spacing: plain ? 0 : 6) {
@@ -166,10 +194,11 @@ struct SuggestionStrip: View {
                     .padding(.horizontal, 8)
                     .frame(maxWidth: .infinity)
                     .frame(height: 40)
-                    .plate(t, chips, x.primary ? t.palette.accentSoft : t.palette.function, radius: 20)
+                    .plate(t, chips, x.primary ? t.palette.accentSoft : t.palette.function, radius: down == i ? 10 : 20)
+                    .animation(Motion.spring(800, 0.6), value: down)
                     .contentShape(Rectangle())
                     .onTapGesture { model.choose(x) }
-                    .onLongPressGesture { if x.kind == .word { model.forget(x.text) } }
+                    .onLongPressGesture(perform: { if x.kind == .word { model.forget(x.text) } }, onPressingChanged: { down = $0 ? i : -1 })
                     .accessibilityAddTraits(.isButton)
             }
         }
@@ -253,7 +282,7 @@ struct ToolbarPill: View {
     @ViewBuilder private func face(_ x: Tool, _ t: Theme) -> some View {
         let on = active(x.id), fg = (t.skin?.chips?.text ?? t.palette.onFunction).color
         ZStack {
-            if on { Capsule().fill(t.palette.accent.color).padding(3) }
+            Capsule().fill(t.palette.accent.color).padding(3).scaleEffect(on ? 1 : 0.6).opacity(on ? 1 : 0).animation(Motion.spring(700, 0.55), value: on)
             if x.icon == "gif" { Text("GIF").font(.system(size: 12, weight: .black)).padding(3).overlay(RoundedRectangle(cornerRadius: 4).stroke(lineWidth: 1.8)) }
             else if x.icon.hasPrefix("text:") { Text(ScriptIcon.text(String(x.icon.dropFirst(5)))).font(.system(size: 17)) }
             else { Image(systemName: x.icon).font(.system(size: 17, weight: .semibold)) }

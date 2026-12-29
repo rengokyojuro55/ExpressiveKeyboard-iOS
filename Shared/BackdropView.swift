@@ -49,7 +49,8 @@ final class BackdropView: UIView {
         CATransaction.begin()
         CATransaction.setDisableActions(true)
         fade.frame = bounds
-        fade.locations = [0, NSNumber(value: Double(max(0, 1 - 64 / max(bounds.height, 1)))), 1]
+        let h = max(bounds.height, 1)
+        fade.locations = [0, NSNumber(value: Double(min(0.4, 12 / h))), NSNumber(value: Double(max(0.5, 1 - 64 / h))), 1]
         CATransaction.commit()
     }
 
@@ -69,7 +70,8 @@ final class BackdropView: UIView {
         paint.isHidden = blend && plain
         // iOS does not deliver touches on fully transparent areas
         backgroundColor = blend ? UIColor(white: t.dark ? 0 : 1, alpha: 0.02) : .clear
-        fade.colors = [UIColor.black.cgColor, UIColor.black.cgColor, UIColor.black.withAlphaComponent(0.02).cgColor]
+        let solid = UIColor.black.cgColor, thin = UIColor.black.withAlphaComponent(0.02).cgColor
+        fade.colors = [thin, solid, solid, thin]
         layer.mask = blend && !plain ? fade : nil
     }
 }

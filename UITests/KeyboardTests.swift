@@ -120,6 +120,43 @@ final class KeyboardTests: XCTestCase {
         pick("Liquid Glass"); shot("look-6-glass-light")
     }
 
+    /// Photographs the movements, made much slower for this run.
+    func testMotion() throws {
+        enableKeyboard()
+        app.launch()
+        sleep(4)
+        let field = app.textFields.firstMatch.exists ? app.textFields.firstMatch : app.textViews.firstMatch
+        field.tap()
+        sleep(5)
+        for turn in 0..<8 where !ours {
+            let globe = any(app, ["Next keyboard", "Tastiera successiva", "Next Keyboard"])
+            guard globe.waitForExistence(timeout: 10) else { print("GLOBE not found"); continue }
+            touch(globe)
+            print("OURS turn \(turn) \(any(app, ["?123"]).waitForExistence(timeout: 15))")
+        }
+        XCTAssertTrue(ours, "the Expressive keyboard is not on screen")
+        sleep(8)
+        func place(_ l: [String]) -> XCUICoordinate {
+            let f = any(app, l).frame
+            return app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: f.midX, dy: f.midY))
+        }
+        func film(_ name: String, _ at: XCUICoordinate, _ n: Int) {
+            at.tap()
+            let t0 = Date()
+            for i in 0..<n { shot(String(format: "m-%@-%02d", name, i)); print("MOTION \(name) \(i) \(Date().timeIntervalSince(t0))") }
+            sleep(9)
+        }
+        let mode = place(["?123"]), tools = place(["Funzioni", "Tools"]), emoji = place(["Emoji"])
+        film("a-symbols", mode, 9)
+        film("b-letters", mode, 9)
+        film("c-emoji", emoji, 6)
+        film("d-back", tools, 9)
+        tap("c")
+        film("e-typed", tools, 5)
+        film("f-tools", tools, 5)
+        XCTAssertTrue(any(app, ["?123"]).exists)
+    }
+
     func testTyping() throws {
         continueAfterFailure = true
         enableKeyboard()

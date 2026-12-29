@@ -11,6 +11,7 @@ final class KeyboardViewController: UIInputViewController {
     private var body: UIHostingController<PanelHost>!
     private var height: NSLayoutConstraint?
     private var opened = false
+    private var shownPanel: Panel?
     private var laidHeight: CGFloat = 0
     /// Colour of the sparks under the finger, when a mod asked for them.
     var sparks: RGBA?
@@ -149,7 +150,9 @@ final class KeyboardViewController: UIInputViewController {
         let s = model.s, t = model.theme, list = rows(), wide = landscape
         lastGlyph = returnGlyph
         let keyH = wide ? max(34, CGFloat(s.keyHeight) * 0.7) : CGFloat(s.keyHeight)
-        let keys = KeyboardCanvas.height(list, s, keyHeight: keyH)
+        // symbols keep the height of the letters, also when these have a row of digits more
+        let ruler = s.numberRow && model.page != 0 && model.target == .field ? LayoutBuilder.rows(model.language, page: 0, settings: s) : list
+        let keys = KeyboardCanvas.height(ruler, s, keyHeight: keyH)
         let head = s.showHeader ? CGFloat(s.headerHeight) - (wide ? 8 : 0) : 6
         let box: CGFloat
         switch model.target {
@@ -170,12 +173,23 @@ final class KeyboardViewController: UIInputViewController {
         header.view.frame = CGRect(x: 0, y: top + gap / 2, width: w, height: box + head)
         let area = CGRect(x: 0, y: top + gap / 2 + box + head + gap / 2, width: w, height: keys)
         let panelOpen = model.target == .field && ![.keyboard, .ai].contains(model.panel)
-        canvas.isHidden = panelOpen
+        let before = shownPanel
+        shownPanel = panelOpen ? model.panel : nil
+        let turns = before != shownPanel && view.window != nil && Motion.on(s)
+        if before != nil, turns, let old = body.view.snapshotView(afterScreenUpdates: false) {
+            old.frame = body.view.frame
+            old.isUserInteractionEnabled = false
+            stage.insertSubview(old, belowSubview: body.view)
+            UIView.animate(withDuration: 0.1 / Motion.speed(s), animations: { old.alpha = 0; old.transform = CGAffineTransform(scaleX: 0.96, y: 0.96) }) { _ in old.removeFromSuperview() }
+        }
+        if panelOpen, before == nil { canvas.conceal() }
         body.view.isHidden = !panelOpen
         canvas.frame = area
         overlay.frame = area
         body.view.frame = CGRect(x: 0, y: area.minY, width: w, height: keys + gap / 2 + CGFloat(s.bottomPadding))
         canvas.show(list, theme: t, shift: model.shift, returnGlyph: lastGlyph)
+        if !panelOpen, before != nil { canvas.reveal() }
+        if panelOpen, turns { Motion.panelIn(body.view.layer, height: body.view.bounds.height, s) }
         if !opened, view.window != nil { opened = true; canvas.playOpening(s.openAnimation) }
     }
 

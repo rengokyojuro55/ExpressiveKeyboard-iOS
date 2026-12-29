@@ -29,6 +29,7 @@ struct PanelTab: View {
             Text(text).font(theme.swiftFont(14, 600)).lineLimit(1).foregroundColor((on ? theme.palette.onAccent : theme.palette.onFunction).color)
                 .padding(.horizontal, 14).frame(height: 34)
                 .background(RoundedRectangle(cornerRadius: on ? 17 : 11, style: .continuous).fill((on ? theme.palette.accent : theme.palette.function).color))
+                .animation(.easeOut(duration: 0.18), value: on)
         }.buttonStyle(SpringPress())
     }
 }

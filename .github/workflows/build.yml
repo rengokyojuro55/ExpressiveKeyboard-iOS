@@ -43,7 +43,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        link: [group, keychain]
+        link: [group, motion]
     runs-on: macos-26-intel
     timeout-minutes: 110
     steps:
@@ -53,6 +53,10 @@ jobs:
         run: |
           mkdir -p /tmp/shots out
           TESTS="-only-testing:UITests/KeyboardTests/testLook -only-testing:UITests/KeyboardTests/testTyping"
+          if [ "${{ matrix.link }}" = motion ]; then
+            sed -i '' 's/static let slow = 1.0/static let slow = 24.0/' Shared/Motion.swift
+            TESTS="-only-testing:UITests/KeyboardTests/testMotion"
+          fi
           if [ "${{ matrix.link }}" = keychain ]; then   # as after signing tools that drop the app group
             sed -i '' 's/static let allowed = true/static let allowed = false/' Shared/AppGroup.swift
             for f in Config/App.entitlements Config/Keyboard.entitlements; do
@@ -72,9 +76,10 @@ jobs:
           xcrun simctl spawn "$UDID" defaults write -g AppleLocale it_IT
           xcrun simctl spawn "$UDID" pluginkit -e use -i "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' dd/Build/Products/Debug-iphonesimulator/Expressive.app/PlugIns/ExpressiveKeyboard.appex/Info.plist)" || true
           xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" > /dev/null
+          xcrun simctl ui "$UDID" appearance dark || true
           TEST_RUNNER_SHOTS=/tmp/shots xcodebuild -project ExpressiveKeyboard.xcodeproj -scheme Expressive -configuration Debug -destination "id=$UDID" -derivedDataPath dd \
             CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES $TESTS -collect-test-diagnostics never -retry-tests-on-failure -test-iterations 2 test-without-building >> out/test.log 2>&1 && R=0 || R=$?
-          grep -E '^(TYPED|LOOK|OURS|TOOL|GLOBE|SETTINGS|HEIGHTS)|error:|passed|failed' out/test.log | sort -u | head -40
+          grep -E '^(TYPED|LOOK|MOTION|OURS|TOOL|GLOBE|SETTINGS|HEIGHTS)|error:|passed|failed' out/test.log | sort -u | head -40
           date; perl -e 'alarm 240; exec @ARGV' xcrun simctl spawn "$UDID" log show --last 55m --style compact --predicate 'subsystem == "ek" OR (process == "ExpressiveKeyboard" AND messageType >= 16)' > /tmp/kb.log 2>&1 || true
           tail -c 900000 /tmp/kb.log > out/keyboard.log
           exit $R

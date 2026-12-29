@@ -84,6 +84,8 @@ struct LookView: View {
             }
             Card(title: T("Animazioni", "Animations")) {
                 Toggle(T("Tasti elastici", "Springy keys"), isOn: $store.value.pressAnimation)
+                Pick(title: T("Cambio di lettere e pannelli", "Changing page"), value: $store.value.animPanel, options: [("WAVE", T("A onda", "Wave")), ("WAVE_SCALE", T("Onda elastica", "Growing wave")), ("CENTER", T("Dal centro", "From the centre")), ("SPLIT", T("A metà", "Split")), ("FOLD", T("Pieghevole", "Fold")), ("FADE", T("Dissolvenza", "Fade")), ("NONE", T("Nessuno", "None"))])
+                SliderRow(title: T("Velocità", "Speed"), value: $store.value.panelAnimSpeed, range: 0.5...2, step: 0.1)
                 Pick(title: T("All'apertura", "When opening"), value: $store.value.openAnimation, options: [("NONE", T("Nessuna", "None")), ("SPRING", T("Molla", "Spring")), ("DOMINO", "Domino"), ("RIPPLE", T("Onda", "Ripple")), ("CASCADE", T("Cascata", "Cascade"))])
             }
             Card(title: T("Condividi il tema", "Share the theme")) {

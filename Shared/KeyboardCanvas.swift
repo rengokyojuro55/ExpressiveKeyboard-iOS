@@ -116,9 +116,13 @@ private final class PopupView: UIView {
     }
     func select(_ i: Int) {
         guard i != selected else { return }
+        let first = selected < 0
         selected = i
         for (k, l) in labels.enumerated() { l.textColor = (k == i && items.count > 1 ? selFg : fg).ui }
-        if items.count > 1, i >= 0 { mark.center = CGPoint(x: slot * (CGFloat(i) + 0.5), y: bounds.midY) }
+        guard items.count > 1, i >= 0 else { return }
+        let to = CGPoint(x: slot * (CGFloat(i) + 0.5), y: bounds.midY)
+        if first { mark.center = to; return }
+        UIView.animate(withDuration: 0.3, delay: 0, usingSpringWithDamping: 0.7, initialSpringVelocity: 0, options: [.beginFromCurrentState, .allowUserInteraction]) { self.mark.center = to }
     }
     func index(at x: CGFloat) -> Int { min(items.count - 1, max(0, Int((x - frame.minX) / slot))) }
 }
@@ -182,17 +186,64 @@ final class KeyboardCanvas: UIView {
         self.shift = shift
         self.returnGlyph = returnGlyph
         self.number = number
+        let wave = !same && interactive && window != nil && !isHidden && !caps.isEmpty && Motion.on(theme.settings)
         if !same {
             cancelTouches()
+            if wave { sendAway(caps); caps = [] }
             let need = rows.reduce(0) { $0 + $1.keys.count }
             while caps.count > need { caps.removeLast().removeFromSuperview() }
-            while caps.count < need { let c = KeyCap(); caps.append(c); addSubview(c) }
+            while caps.count < need { let c = spare.popLast() ?? KeyCap(); caps.append(c); addSubview(c) }
             var i = 0
             for (r, row) in rows.enumerated() { for k in row.keys { caps[i].key = k; caps[i].row = r; i += 1 } }
         }
         trail.strokeColor = (theme.skin?.trail ?? theme.palette.accent.alpha(0.55)).cg
         setNeedsLayout()
         layoutIfNeeded()
+        if wave { play(caps, leaving: false) }
+    }
+
+    // MARK: pages that come and go
+
+    /// Keys of the previous page: they fade out under the new ones, then wait here to be used again.
+    private var spare: [KeyCap] = []
+    private var rowCount = 1
+
+    private func play(_ list: [KeyCap], leaving: Bool) {
+        if !leaving { rowCount = rows.count }
+        for c in list where !c.isHidden {
+            Motion.key(c.layer, row: rowCount > 1 ? CGFloat(c.row) / CGFloat(rowCount - 1) : 0, col: c.center.x / max(1, bounds.width), leaving: leaving, theme.settings)
+        }
+    }
+
+    private func sendAway(_ old: [KeyCap]) {
+        play(old, leaving: true)
+        for c in old { c.isAccessibilityElement = false }
+        DispatchQueue.main.asyncAfter(deadline: .now() + Motion.leaveTime(theme.settings) + 0.02) { [weak self] in
+            for c in old { c.removeFromSuperview(); c.layer.removeAllAnimations(); c.transform = .identity }
+            guard let self = self, self.spare.count < 50 else { return }
+            self.spare += old
+        }
+    }
+
+    /// The keys give their place to a panel, or take it back.
+    func conceal() {
+        cancelTouches()
+        isUserInteractionEnabled = false
+        accessibilityElementsHidden = true
+        guard !isHidden, window != nil, Motion.on(theme.settings) else { isHidden = true; return }
+        play(caps, leaving: true)
+        DispatchQueue.main.asyncAfter(deadline: .now() + Motion.leaveTime(theme.settings) + 0.02) { [weak self] in
+            guard let self = self, !self.isUserInteractionEnabled else { return }
+            self.isHidden = true
+            self.caps.forEach { Motion.clear($0.layer) }
+        }
+    }
+    func reveal() {
+        isUserInteractionEnabled = interactive
+        accessibilityElementsHidden = !interactive
+        isHidden = false
+        caps.forEach { Motion.clear($0.layer) }
+        if window != nil, Motion.on(theme.settings) { play(caps, leaving: false) }
     }
 
     func setShift(_ s: ShiftState) {
@@ -377,7 +428,11 @@ final class KeyboardCanvas: UIView {
         guard let area = popupLayer else { return }
         if popup.superview !== area { area.addSubview(popup) }
         area.bringSubviewToFront(popup)
+        let fresh = popup.isHidden || items.count == 1
         popup.isHidden = false
+        if fresh, theme.settings.pressAnimation, !UIAccessibility.isReduceMotionEnabled {
+            popup.layer.add(Motion.layerSpring("transform.scale", from: 0.5, to: 1, 1500, 0.65, 1 / Motion.slow), forKey: "pop")
+        }
         popup.show(items, selected: sel, anchor: area.convert(c.cell, from: self), in: area.bounds, theme: theme)
     }
 
